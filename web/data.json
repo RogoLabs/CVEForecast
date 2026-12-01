@@ -1,36 +1,35 @@
 {
-  "generated_at": "2026-11-30T05:34:54.839982+00:00",
+  "generated_at": "2026-12-01T13:31:10.934148+00:00",
   "version": "0.13",
   "best_model": "LinearRegression",
   "model_rankings": [
     {
       "model_name": "LinearRegression",
       "n_origins": 24,
-      "mase": 4.449,
-      "mase_std": 3.537,
-      "mape": 24.49,
-      "mae": 2216.09,
-      "bias_pct": -24.71,
+      "mase": 5.171,
+      "mase_std": 4.12,
+      "mape": 26.44,
+      "mae": 2638.58,
+      "bias_pct": -29.33,
       "mase_by_horizon": {
-        "1": 2.124,
-        "2": 2.743,
-        "3": 3.482,
-        "4": 3.901,
-        "5": 4.133,
-        "6": 4.411,
-        "7": 4.686,
-        "8": 5.009,
-        "9": 5.201,
-        "10": 5.5,
-        "11": 5.827,
-        "12": 6.169,
-        "13": 6.452,
-        "14": 6.961
+        "1": 2.095,
+        "2": 2.878,
+        "3": 3.951,
+        "4": 4.56,
+        "5": 4.951,
+        "6": 5.354,
+        "7": 5.748,
+        "8": 6.116,
+        "9": 6.371,
+        "10": 6.765,
+        "11": 7.256,
+        "12": 7.762,
+        "13": 8.068
       },
       "beats_naive": true,
       "n_errors": 0,
       "is_baseline": false,
-      "naive_threshold": 4.943,
+      "naive_threshold": 5.63,
       "in_ensemble": true,
       "hyperparameters": {
         "lags": 30,
@@ -47,96 +46,93 @@
       "tuned_at": "2026-10-01T09:26:32.787101"
     },
     {
+      "model_name": "NaiveDrift",
+      "n_origins": 24,
+      "mase": 5.63,
+      "mase_std": 4.105,
+      "mape": 27.78,
+      "mae": 2822.28,
+      "bias_pct": -38.3,
+      "mase_by_horizon": {
+        "1": 1.491,
+        "2": 2.197,
+        "3": 3.094,
+        "4": 4.074,
+        "5": 4.942,
+        "6": 5.706,
+        "7": 6.411,
+        "8": 7.09,
+        "9": 7.865,
+        "10": 8.458,
+        "11": 8.98,
+        "12": 10.148,
+        "13": 10.336
+      },
+      "beats_naive": null,
+      "n_errors": 0,
+      "is_baseline": true,
+      "naive_threshold": 5.63,
+      "in_ensemble": false
+    },
+    {
       "model_name": "TBATS",
       "n_origins": 24,
-      "mase": 4.929,
-      "mase_std": 3.913,
-      "mape": 25.17,
-      "mae": 2462.37,
-      "bias_pct": -35.87,
+      "mase": 5.76,
+      "mase_std": 4.547,
+      "mape": 27.56,
+      "mae": 2946.57,
+      "bias_pct": -40.14,
       "mase_by_horizon": {
-        "1": 2.109,
-        "2": 2.749,
-        "3": 3.419,
-        "4": 3.915,
-        "5": 4.433,
-        "6": 4.859,
-        "7": 5.268,
-        "8": 5.653,
-        "9": 5.99,
-        "10": 6.275,
-        "11": 6.851,
-        "12": 7.263,
-        "13": 7.63,
-        "14": 8.418
+        "1": 2.13,
+        "2": 2.994,
+        "3": 3.839,
+        "4": 4.589,
+        "5": 5.28,
+        "6": 5.892,
+        "7": 6.463,
+        "8": 6.983,
+        "9": 7.474,
+        "10": 7.938,
+        "11": 8.513,
+        "12": 9.248,
+        "13": 9.71
       },
-      "beats_naive": true,
+      "beats_naive": false,
       "n_errors": 0,
       "is_baseline": false,
-      "naive_threshold": 4.943,
-      "in_ensemble": true,
+      "naive_threshold": 5.63,
+      "in_ensemble": false,
       "hyperparameters": {
         "season_length": 12
       }
     },
     {
-      "model_name": "NaiveDrift",
-      "n_origins": 24,
-      "mase": 4.943,
-      "mase_std": 3.415,
-      "mape": 26.02,
-      "mae": 2427.72,
-      "bias_pct": -35.27,
-      "mase_by_horizon": {
-        "1": 1.541,
-        "2": 2.077,
-        "3": 2.893,
-        "4": 3.557,
-        "5": 4.25,
-        "6": 4.845,
-        "7": 5.289,
-        "8": 5.913,
-        "9": 6.421,
-        "10": 6.766,
-        "11": 7.435,
-        "12": 8.021,
-        "13": 8.237,
-        "14": 9.438
-      },
-      "beats_naive": null,
-      "n_errors": 0,
-      "is_baseline": true,
-      "naive_threshold": 4.943,
-      "in_ensemble": false
-    },
-    {
       "model_name": "Prophet",
       "n_origins": 24,
-      "mase": 4.958,
-      "mase_std": 4.414,
-      "mape": 25.11,
-      "mae": 2498.49,
-      "bias_pct": -37.12,
+      "mase": 5.896,
+      "mase_std": 5.025,
+      "mape": 27.88,
+      "mae": 3067.29,
+      "bias_pct": -42.51,
       "mase_by_horizon": {
-        "1": 2.848,
-        "2": 3.17,
-        "3": 3.667,
-        "4": 4.046,
-        "5": 4.44,
-        "6": 4.697,
-        "7": 5.069,
-        "8": 5.374,
-        "9": 5.661,
-        "10": 6.077,
-        "11": 6.576,
-        "12": 6.993,
-        "13": 7.516,
-        "14": 8.375
+        "1": 3.122,
+        "2": 3.681,
+        "3": 4.251,
+        "4": 4.823,
+        "5": 5.362,
+        "6": 5.819,
+        "7": 6.278,
+        "8": 6.759,
+        "9": 7.194,
+        "10": 7.741,
+        "11": 8.26,
+        "12": 8.982,
+        "13": 9.669
       },
       "beats_naive": false,
       "n_errors": 0,
       "is_baseline": false,
-      "naive_threshold": 4.943,
+      "naive_threshold": 5.63,
       "in_ensemble": false,
       "hyperparameters": {
         "yearly_seasonality": true,
@@ -155,31 +151,30 @@
     {
       "model_name": "KalmanFilter",
       "n_origins": 24,
-      "mase": 5.18,
-      "mase_std": 4.0,
-      "mape": 26.25,
-      "mae": 2583.16,
-      "bias_pct": -40.69,
+      "mase": 5.958,
+      "mase_std": 4.745,
+      "mape": 28.06,
+      "mae": 3048.46,
+      "bias_pct": -44.29,
       "mase_by_horizon": {
-        "1": 2.105,
-        "2": 2.757,
-        "3": 3.413,
-        "4": 4.071,
-        "5": 4.574,
-        "6": 4.976,
-        "7": 5.374,
-        "8": 5.778,
-        "9": 6.197,
-        "10": 6.727,
-        "11": 7.354,
-        "12": 7.917,
-        "13": 8.538,
-        "14": 9.562
+        "1": 2.074,
+        "2": 2.998,
+        "3": 3.826,
+        "4": 4.768,
+        "5": 5.42,
+        "6": 5.982,
+        "7": 6.547,
+        "8": 7.091,
+        "9": 7.713,
+        "10": 8.358,
+        "11": 8.995,
+        "12": 9.829,
+        "13": 10.679
       },
       "beats_naive": false,
       "n_errors": 0,
       "is_baseline": false,
-      "naive_threshold": 4.943,
+      "naive_threshold": 5.63,
       "in_ensemble": false,
       "hyperparameters": {
         "dim_x": 5
@@ -189,31 +184,30 @@
     {
       "model_name": "AutoARIMA",
       "n_origins": 24,
-      "mase": 5.2,
-      "mase_std": 3.921,
-      "mape": 26.57,
-      "mae": 2587.6,
-      "bias_pct": -40.6,
+      "mase": 5.98,
+      "mase_std": 4.61,
+      "mape": 28.51,
+      "mae": 3048.94,
+      "bias_pct": -44.16,
       "mase_by_horizon": {
-        "1": 2.117,
-        "2": 2.799,
-        "3": 3.509,
-        "4": 4.07,
-        "5": 4.578,
-        "6": 5.0,
-        "7": 5.389,
-        "8": 5.806,
-        "9": 6.198,
-        "10": 6.722,
-        "11": 7.327,
-        "12": 7.92,
-        "13": 8.6,
-        "14": 9.565
+        "1": 2.147,
+        "2": 3.053,
+        "3": 3.885,
+        "4": 4.697,
+        "5": 5.371,
+        "6": 5.987,
+        "7": 6.558,
+        "8": 7.127,
+        "9": 7.741,
+        "10": 8.382,
+        "11": 9.0,
+        "12": 9.881,
+        "13": 10.743
       },
       "beats_naive": false,
       "n_errors": 0,
       "is_baseline": false,
-      "naive_threshold": 4.943,
+      "naive_threshold": 5.63,
       "in_ensemble": false,
       "hyperparameters": {
         "start_p": 0,
@@ -231,31 +225,30 @@
     {
       "model_name": "Theta",
       "n_origins": 24,
-      "mase": 5.364,
-      "mase_std": 3.951,
-      "mape": 27.77,
-      "mae": 2664.18,
-      "bias_pct": -41.59,
+      "mase": 6.116,
+      "mase_std": 4.643,
+      "mape": 29.45,
+      "mae": 3114.69,
+      "bias_pct": -44.84,
       "mase_by_horizon": {
-        "1": 2.295,
-        "2": 2.732,
-        "3": 3.609,
-        "4": 4.115,
-        "5": 4.653,
-        "6": 5.128,
-        "7": 5.533,
-        "8": 6.075,
-        "9": 6.356,
-        "10": 7.077,
-        "11": 7.621,
-        "12": 8.228,
-        "13": 8.811,
-        "14": 9.981
+        "1": 2.293,
+        "2": 2.968,
+        "3": 3.963,
+        "4": 4.834,
+        "5": 5.436,
+        "6": 6.034,
+        "7": 6.579,
+        "8": 7.279,
+        "9": 7.942,
+        "10": 8.727,
+        "11": 9.293,
+        "12": 10.194,
+        "13": 11.08
       },
       "beats_naive": false,
       "n_errors": 0,
       "is_baseline": false,
-      "naive_threshold": 4.943,
+      "naive_threshold": 5.63,
       "in_ensemble": false,
       "hyperparameters": {
         "season_mode": "ADDITIVE",
@@ -266,31 +259,30 @@
     {
       "model_name": "FourTheta",
       "n_origins": 24,
-      "mase": 5.447,
-      "mase_std": 4.052,
-      "mape": 28.2,
-      "mae": 2708.17,
-      "bias_pct": -42.75,
+      "mase": 6.216,
+      "mase_std": 4.737,
+      "mape": 29.95,
+      "mae": 3170.03,
+      "bias_pct": -46.1,
       "mase_by_horizon": {
-        "1": 2.414,
-        "2": 2.87,
-        "3": 3.737,
-        "4": 4.217,
-        "5": 4.705,
-        "6": 5.183,
-        "7": 5.569,
-        "8": 6.083,
-        "9": 6.389,
-        "10": 7.145,
-        "11": 7.696,
-        "12": 8.305,
-        "13": 8.933,
-        "14": 10.107
+        "1": 2.428,
+        "2": 3.127,
+        "3": 4.114,
+        "4": 4.959,
+        "5": 5.514,
+        "6": 6.115,
+        "7": 6.639,
+        "8": 7.319,
+        "9": 7.995,
+        "10": 8.805,
+        "11": 9.383,
+        "12": 10.275,
+        "13": 11.208
       },
       "beats_naive": false,
       "n_errors": 0,
       "is_baseline": false,
-      "naive_threshold": 4.943,
+      "naive_threshold": 5.63,
       "in_ensemble": false,
       "hyperparameters": {
         "season_mode": "ADDITIVE",
@@ -301,31 +293,30 @@
     {
       "model_name": "ExponentialSmoothing",
       "n_origins": 24,
-      "mase": 5.557,
-      "mase_std": 3.782,
-      "mape": 28.91,
-      "mae": 2746.71,
-      "bias_pct": -43.78,
+      "mase": 6.292,
+      "mase_std": 4.541,
+      "mape": 30.42,
+      "mae": 3188.98,
+      "bias_pct": -46.77,
       "mase_by_horizon": {
-        "1": 1.94,
-        "2": 2.722,
-        "3": 3.517,
-        "4": 4.146,
-        "5": 4.755,
-        "6": 5.265,
-        "7": 5.752,
-        "8": 6.317,
-        "9": 6.845,
-        "10": 7.452,
-        "11": 8.14,
-        "12": 8.796,
-        "13": 9.532,
-        "14": 10.711
+        "1": 1.948,
+        "2": 2.957,
+        "3": 3.874,
+        "4": 4.758,
+        "5": 5.53,
+        "6": 6.228,
+        "7": 6.9,
+        "8": 7.616,
+        "9": 8.376,
+        "10": 9.112,
+        "11": 9.809,
+        "12": 10.768,
+        "13": 11.819
       },
       "beats_naive": false,
       "n_errors": 0,
       "is_baseline": false,
-      "naive_threshold": 4.943,
+      "naive_threshold": 5.63,
       "in_ensemble": false,
       "hyperparameters": {
         "trend": null,
@@ -344,31 +335,30 @@
     {
       "model_name": "CatBoost",
       "n_origins": 24,
-      "mase": 5.812,
-      "mase_std": 4.098,
-      "mape": 30.32,
-      "mae": 2881.98,
-      "bias_pct": -46.41,
+      "mase": 6.588,
+      "mase_std": 4.775,
+      "mape": 32.05,
+      "mae": 3348.67,
+      "bias_pct": -49.56,
       "mase_by_horizon": {
-        "1": 2.313,
-        "2": 3.071,
-        "3": 3.77,
-        "4": 4.367,
-        "5": 5.032,
-        "6": 5.564,
-        "7": 6.045,
-        "8": 6.59,
-        "9": 7.118,
-        "10": 7.677,
-        "11": 8.244,
-        "12": 8.96,
-        "13": 9.656,
-        "14": 10.826
+        "1": 2.389,
+        "2": 3.334,
+        "3": 4.146,
+        "4": 4.992,
+        "5": 5.815,
+        "6": 6.552,
+        "7": 7.262,
+        "8": 7.958,
+        "9": 8.661,
+        "10": 9.355,
+        "11": 9.95,
+        "12": 10.99,
+        "13": 11.973
       },
       "beats_naive": false,
       "n_errors": 0,
       "is_baseline": false,
-      "naive_threshold": 4.943,
+      "naive_threshold": 5.63,
       "in_ensemble": false,
       "hyperparameters": {
         "lags": 36,
@@ -384,33 +374,69 @@
       "tuned_at": "2026-10-01T09:26:32.787137"
     },
     {
-      "model_name": "RandomForest",
+      "model_name": "Croston",
       "n_origins": 24,
-      "mase": 5.823,
-      "mase_std": 4.369,
-      "mape": 30.12,
-      "mae": 2904.5,
-      "bias_pct": -46.82,
+      "mase": 6.666,
+      "mase_std": 4.694,
+      "mape": 32.6,
+      "mae": 3401.57,
+      "bias_pct": -50.54,
       "mase_by_horizon": {
-        "1": 2.681,
-        "2": 3.275,
-        "3": 3.905,
-        "4": 4.428,
-        "5": 4.973,
-        "6": 5.443,
-        "7": 5.919,
-        "8": 6.444,
-        "9": 6.964,
-        "10": 7.565,
-        "11": 8.228,
-        "12": 8.897,
-        "13": 9.601,
-        "14": 10.734
+        "1": 2.609,
+        "2": 3.518,
+        "3": 4.313,
+        "4": 5.119,
+        "5": 5.837,
+        "6": 6.51,
+        "7": 7.206,
+        "8": 7.904,
+        "9": 8.651,
+        "10": 9.384,
+        "11": 10.08,
+        "12": 11.033,
+        "13": 12.134
       },
       "beats_naive": false,
       "n_errors": 0,
       "is_baseline": false,
-      "naive_threshold": 4.943,
+      "naive_threshold": 5.63,
+      "in_ensemble": false,
+      "hyperparameters": {
+        "alpha_d": 0.1,
+        "alpha_p": 0.1,
+        "quantiles": null,
+        "random_state": 42,
+        "version": "optimized"
+      },
+      "tuned_at": "2026-10-01T09:26:32.787094"
+    },
+    {
+      "model_name": "RandomForest",
+      "n_origins": 24,
+      "mase": 6.667,
+      "mase_std": 4.959,
+      "mape": 32.23,
+      "mae": 3421.19,
+      "bias_pct": -50.7,
+      "mase_by_horizon": {
+        "1": 2.9,
+        "2": 3.713,
+        "3": 4.423,
+        "4": 5.148,
+        "5": 5.841,
+        "6": 6.47,
+        "7": 7.112,
+        "8": 7.784,
+        "9": 8.528,
+        "10": 9.267,
+        "11": 9.949,
+        "12": 10.908,
+        "13": 11.927
+      },
+      "beats_naive": false,
+      "n_errors": 0,
+      "is_baseline": false,
+      "naive_threshold": 5.63,
       "in_ensemble": false,
       "hyperparameters": {
         "lags": 36,
@@ -426,71 +452,32 @@
       "tuned_at": "2026-10-01T09:26:32.787122"
     },
     {
-      "model_name": "Croston",
-      "n_origins": 24,
-      "mase": 5.876,
-      "mase_std": 4.028,
-      "mape": 30.94,
-      "mae": 2914.28,
-      "bias_pct": -47.12,
-      "mase_by_horizon": {
-        "1": 2.452,
-        "2": 3.147,
-        "3": 3.853,
-        "4": 4.447,
-        "5": 5.018,
-        "6": 5.515,
-        "7": 6.039,
-        "8": 6.588,
-        "9": 7.113,
-        "10": 7.718,
-        "11": 8.407,
-        "12": 9.064,
-        "13": 9.841,
-        "14": 11.022
-      },
-      "beats_naive": false,
-      "n_errors": 0,
-      "is_baseline": false,
-      "naive_threshold": 4.943,
-      "in_ensemble": false,
-      "hyperparameters": {
-        "alpha_d": 0.1,
-        "alpha_p": 0.1,
-        "quantiles": null,
-        "random_state": 42,
-        "version": "optimized"
-      },
-      "tuned_at": "2026-10-01T09:26:32.787094"
-    },
-    {
       "model_name": "XGBoost",
       "n_origins": 24,
-      "mase": 6.022,
-      "mase_std": 4.546,
-      "mape": 31.21,
-      "mae": 3003.05,
-      "bias_pct": -48.25,
+      "mase": 6.885,
+      "mase_std": 5.206,
+      "mape": 33.44,
+      "mae": 3518.05,
+      "bias_pct": -52.0,
       "mase_by_horizon": {
-        "1": 2.729,
-        "2": 3.445,
-        "3": 3.993,
-        "4": 4.701,
-        "5": 5.232,
-        "6": 5.765,
-        "7": 6.274,
-        "8": 6.724,
-        "9": 7.162,
-        "10": 7.707,
-        "11": 8.428,
-        "12": 9.093,
-        "13": 9.77,
-        "14": 10.827
+        "1": 2.783,
+        "2": 3.807,
+        "3": 4.44,
+        "4": 5.464,
+        "5": 6.15,
+        "6": 6.838,
+        "7": 7.543,
+        "8": 8.151,
+        "9": 8.806,
+        "10": 9.481,
+        "11": 10.238,
+        "12": 11.187,
+        "13": 12.099
       },
       "beats_naive": false,
       "n_errors": 0,
       "is_baseline": false,
-      "naive_threshold": 4.943,
+      "naive_threshold": 5.63,
       "in_ensemble": false,
       "hyperparameters": {
         "lags": 24,
@@ -512,31 +499,30 @@
     {
       "model_name": "LightGBM",
       "n_origins": 24,
-      "mase": 6.677,
-      "mase_std": 4.573,
-      "mape": 36.74,
-      "mae": 3315.92,
-      "bias_pct": -54.47,
+      "mase": 7.551,
+      "mase_std": 5.18,
+      "mape": 38.67,
+      "mae": 3867.4,
+      "bias_pct": -58.28,
       "mase_by_horizon": {
-        "1": 3.597,
-        "2": 4.131,
-        "3": 4.779,
-        "4": 5.309,
-        "5": 5.766,
-        "6": 6.265,
-        "7": 6.724,
-        "8": 7.198,
-        "9": 7.739,
-        "10": 8.345,
-        "11": 9.093,
-        "12": 9.768,
-        "13": 10.607,
-        "14": 11.788
+        "1": 3.935,
+        "2": 4.62,
+        "3": 5.348,
+        "4": 6.083,
+        "5": 6.682,
+        "6": 7.34,
+        "7": 7.971,
+        "8": 8.591,
+        "9": 9.323,
+        "10": 10.035,
+        "11": 10.784,
+        "12": 11.741,
+        "13": 12.918
       },
       "beats_naive": false,
       "n_errors": 0,
       "is_baseline": false,
-      "naive_threshold": 4.943,
+      "naive_threshold": 5.63,
       "in_ensemble": false,
       "hyperparameters": {
         "lags": 48,
@@ -566,31 +552,30 @@
     {
       "model_name": "NaiveSeasonal",
       "n_origins": 24,
-      "mase": 6.744,
-      "mase_std": 5.125,
-      "mape": 37.62,
-      "mae": 3365.47,
-      "bias_pct": -53.72,
+      "mase": 7.72,
+      "mase_std": 5.869,
+      "mape": 39.98,
+      "mae": 3990.7,
+      "bias_pct": -58.7,
       "mase_by_horizon": {
-        "1": 4.468,
-        "2": 4.774,
-        "3": 5.186,
-        "4": 5.468,
-        "5": 5.792,
-        "6": 6.149,
-        "7": 6.541,
-        "8": 6.978,
-        "9": 7.437,
-        "10": 7.937,
-        "11": 8.522,
-        "12": 9.017,
-        "13": 10.924,
-        "14": 11.974
+        "1": 4.92,
+        "2": 5.451,
+        "3": 5.88,
+        "4": 6.378,
+        "5": 6.877,
+        "6": 7.404,
+        "7": 7.93,
+        "8": 8.488,
+        "9": 9.078,
+        "10": 9.673,
+        "11": 10.224,
+        "12": 11.079,
+        "13": 13.086
       },
       "beats_naive": null,
       "n_errors": 0,
       "is_baseline": true,
-      "naive_threshold": 4.943,
+      "naive_threshold": 5.63,
       "in_ensemble": false,
       "hyperparameters": {
         "K": 12
@@ -599,31 +584,30 @@
     {
       "model_name": "NaiveMean",
       "n_origins": 24,
-      "mase": 10.145,
-      "mase_std": 5.164,
-      "mape": 65.33,
-      "mae": 4973.64,
-      "bias_pct": -82.05,
+      "mase": 11.104,
+      "mase_std": 5.742,
+      "mape": 66.8,
+      "mae": 5616.45,
+      "bias_pct": -84.95,
       "mase_by_horizon": {
-        "1": 7.311,
-        "2": 7.793,
-        "3": 8.344,
-        "4": 8.795,
-        "5": 9.263,
-        "6": 9.689,
-        "7": 10.124,
-        "8": 10.595,
-        "9": 11.111,
-        "10": 11.707,
-        "11": 12.436,
-        "12": 13.11,
-        "13": 13.907,
-        "14": 15.101
+        "1": 7.746,
+        "2": 8.422,
+        "3": 9.029,
+        "4": 9.676,
+        "5": 10.265,
+        "6": 10.841,
+        "7": 11.418,
+        "8": 12.04,
+        "9": 12.724,
+        "10": 13.446,
+        "11": 14.172,
+        "12": 15.089,
+        "13": 16.289
       },
       "beats_naive": null,
       "n_errors": 0,
       "is_baseline": true,
-      "naive_threshold": 4.943,
+      "naive_threshold": 5.63,
       "in_ensemble": false
     }
   ],
@@ -1873,368 +1857,362 @@
     "2026": {
       "NaiveDrift": {
         "year": 2026,
-        "total": 124138,
-        "actual_ytd": 105485,
-        "forecast_remainder": 18653,
-        "months_actual": 11,
-        "months_forecast": 1
+        "total": 125784,
+        "actual_ytd": 107295,
+        "forecast_remainder": 18489,
+        "months_actual": 12,
+        "months_forecast": 0
       },
       "Prophet": {
         "year": 2026,
-        "total": 115642,
-        "actual_ytd": 105485,
-        "forecast_remainder": 10157,
-        "months_actual": 11,
-        "months_forecast": 1
+        "total": 118074,
+        "actual_ytd": 107295,
+        "forecast_remainder": 10779,
+        "months_actual": 12,
+        "months_forecast": 0
       },
       "ExponentialSmoothing": {
         "year": 2026,
-        "total": 121751,
-        "actual_ytd": 105485,
-        "forecast_remainder": 16266,
-        "months_actual": 11,
-        "months_forecast": 1
+        "total": 124659,
+        "actual_ytd": 107295,
+        "forecast_remainder": 17364,
+        "months_actual": 12,
+        "months_forecast": 0
       },
       "TBATS": {
         "year": 2026,
-        "total": 122491,
-        "actual_ytd": 105485,
-        "forecast_remainder": 17006,
-        "months_actual": 11,
-        "months_forecast": 1
+        "total": 126283,
+        "actual_ytd": 107295,
+        "forecast_remainder": 18988,
+        "months_actual": 12,
+        "months_forecast": 0
       },
       "XGBoost": {
         "year": 2026,
-        "total": 120596,
-        "actual_ytd": 105485,
-        "forecast_remainder": 15111,
-        "months_actual": 11,
-        "months_forecast": 1
+        "total": 123292,
+        "actual_ytd": 107295,
+        "forecast_remainder": 15997,
+        "months_actual": 12,
+        "months_forecast": 0
       },
       "LightGBM": {
         "year": 2026,
-        "total": 113151,
-        "actual_ytd": 105485,
-        "forecast_remainder": 7666,
-        "months_actual": 11,
-        "months_forecast": 1
+        "total": 114555,
+        "actual_ytd": 107295,
+        "forecast_remainder": 7260,
+        "months_actual": 12,
+        "months_forecast": 0
       },
       "CatBoost": {
         "year": 2026,
-        "total": 121161,
-        "actual_ytd": 105485,
-        "forecast_remainder": 15676,
-        "months_actual": 11,
-        "months_forecast": 1
+        "total": 123344,
+        "actual_ytd": 107295,
+        "forecast_remainder": 16049,
+        "months_actual": 12,
+        "months_forecast": 0
       },
       "RandomForest": {
         "year": 2026,
-        "total": 116411,
-        "actual_ytd": 105485,
-        "forecast_remainder": 10926,
-        "months_actual": 11,
-        "months_forecast": 1
+        "total": 119082,
+        "actual_ytd": 107295,
+        "forecast_remainder": 11787,
+        "months_actual": 12,
+        "months_forecast": 0
       },
       "LinearRegression": {
         "year": 2026,
-        "total": 120351,
-        "actual_ytd": 105485,
-        "forecast_remainder": 14866,
-        "months_actual": 11,
-        "months_forecast": 1
+        "total": 122807,
+        "actual_ytd": 107295,
+        "forecast_remainder": 15512,
+        "months_actual": 12,
+        "months_forecast": 0
       },
       "AutoARIMA": {
         "year": 2026,
-        "total": 121642,
-        "actual_ytd": 105485,
-        "forecast_remainder": 16157,
-        "months_actual": 11,
-        "months_forecast": 1
+        "total": 124332,
+        "actual_ytd": 107295,
+        "forecast_remainder": 17037,
+        "months_actual": 12,
+        "months_forecast": 0
       },
       "Theta": {
         "year": 2026,
-        "total": 121576,
-        "actual_ytd": 105485,
-        "forecast_remainder": 16091,
-        "months_actual": 11,
-        "months_forecast": 1
+        "total": 124305,
+        "actual_ytd": 107295,
+        "forecast_remainder": 17010,
+        "months_actual": 12,
+        "months_forecast": 0
       },
       "FourTheta": {
         "year": 2026,
-        "total": 121228,
-        "actual_ytd": 105485,
-        "forecast_remainder": 15743,
-        "months_actual": 11,
-        "months_forecast": 1
+        "total": 124047,
+        "actual_ytd": 107295,
+        "forecast_remainder": 16752,
+        "months_actual": 12,
+        "months_forecast": 0
       },
       "KalmanFilter": {
         "year": 2026,
-        "total": 121601,
-        "actual_ytd": 105485,
-        "forecast_remainder": 16116,
-        "months_actual": 11,
-        "months_forecast": 1
+        "total": 124816,
+        "actual_ytd": 107295,
+        "forecast_remainder": 17521,
+        "months_actual": 12,
+        "months_forecast": 0
       },
       "Croston": {
         "year": 2026,
-        "total": 117893,
-        "actual_ytd": 105485,
-        "forecast_remainder": 12408,
-        "months_actual": 11,
-        "months_forecast": 1
+        "total": 120769,
+        "actual_ytd": 107295,
+        "forecast_remainder": 13474,
+        "months_actual": 12,
+        "months_forecast": 0
       },
       "NaiveSeasonal": {
         "year": 2026,
-        "total": 111059,
-        "actual_ytd": 105485,
-        "forecast_remainder": 5574,
-        "months_actual": 11,
-        "months_forecast": 1
+        "total": 112681,
+        "actual_ytd": 107295,
+        "forecast_remainder": 5386,
+        "months_actual": 12,
+        "months_forecast": 0
       },
       "NaiveMean": {
         "year": 2026,
-        "total": 107893,
-        "actual_ytd": 105485,
-        "forecast_remainder": 2408,
-        "months_actual": 11,
-        "months_forecast": 1
+        "total": 109641,
+        "actual_ytd": 107295,
+        "forecast_remainder": 2346,
+        "months_actual": 12,
+        "months_forecast": 0
       },
       "Ensemble": {
         "year": 2026,
-        "total": 121421,
-        "actual_ytd": 105485,
-        "forecast_remainder": 15936,
-        "months_actual": 11,
-        "months_forecast": 1,
-        "lower_80": 119344,
-        "upper_80": 131191
+        "total": 122807,
+        "actual_ytd": 107295,
+        "forecast_remainder": 15512,
+        "months_actual": 12,
+        "months_forecast": 0,
+        "lower_80": 119881,
+        "upper_80": 128731
       }
     },
     "2027": {
       "NaiveDrift": {
         "year": 2027,
-        "total": 242668,
+        "total": 252624,
         "actual_ytd": 0,
-        "forecast_remainder": 242668,
+        "forecast_remainder": 252624,
         "months_actual": 0,
         "months_forecast": 12
       },
       "Prophet": {
         "year": 2027,
-        "total": 150471,
+        "total": 174277,
         "actual_ytd": 0,
-        "forecast_remainder": 150471,
+        "forecast_remainder": 174277,
         "months_actual": 0,
         "months_forecast": 12
       },
       "ExponentialSmoothing": {
         "year": 2027,
-        "total": 184586,
+        "total": 206000,
         "actual_ytd": 0,
-        "forecast_remainder": 184586,
+        "forecast_remainder": 206000,
         "months_actual": 0,
         "months_forecast": 12
       },
       "TBATS": {
         "year": 2027,
-        "total": 299994,
+        "total": 419691,
         "actual_ytd": 0,
-        "forecast_remainder": 299994,
+        "forecast_remainder": 419691,
         "months_actual": 0,
         "months_forecast": 12
       },
       "XGBoost": {
         "year": 2027,
-        "total": 161299,
+        "total": 183653,
         "actual_ytd": 0,
-        "forecast_remainder": 161299,
+        "forecast_remainder": 183653,
         "months_actual": 0,
         "months_forecast": 12
       },
       "LightGBM": {
         "year": 2027,
-        "total": 86996,
+        "total": 97295,
         "actual_ytd": 0,
-        "forecast_remainder": 86996,
+        "forecast_remainder": 97295,
         "months_actual": 0,
         "months_forecast": 12
       },
       "CatBoost": {
         "year": 2027,
-        "total": 181293,
+        "total": 185432,
         "actual_ytd": 0,
-        "forecast_remainder": 181293,
+        "forecast_remainder": 185432,
         "months_actual": 0,
         "months_forecast": 12
       },
       "RandomForest": {
         "year": 2027,
-        "total": 136693,
+        "total": 154085,
         "actual_ytd": 0,
-        "forecast_remainder": 136693,
+        "forecast_remainder": 154085,
         "months_actual": 0,
         "months_forecast": 12
       },
       "LinearRegression": {
         "year": 2027,
-        "total": 119746,
+        "total": 126043,
         "actual_ytd": 0,
-        "forecast_remainder": 119746,
+        "forecast_remainder": 126043,
         "months_actual": 0,
         "months_forecast": 12
       },
       "AutoARIMA": {
         "year": 2027,
-        "total": 208411,
+        "total": 231520,
         "actual_ytd": 0,
-        "forecast_remainder": 208411,
+        "forecast_remainder": 231520,
         "months_actual": 0,
         "months_forecast": 12
       },
       "Theta": {
         "year": 2027,
-        "total": 193435,
+        "total": 214458,
         "actual_ytd": 0,
-        "forecast_remainder": 193435,
+        "forecast_remainder": 214458,
         "months_actual": 0,
         "months_forecast": 12
       },
       "FourTheta": {
         "year": 2027,
-        "total": 189253,
+        "total": 211209,
         "actual_ytd": 0,
-        "forecast_remainder": 189253,
+        "forecast_remainder": 211209,
         "months_actual": 0,
         "months_forecast": 12
       },
       "KalmanFilter": {
         "year": 2027,
-        "total": 176497,
+        "total": 219314,
         "actual_ytd": 0,
-        "forecast_remainder": 176497,
+        "forecast_remainder": 219314,
         "months_actual": 0,
         "months_forecast": 12
       },
       "Croston": {
         "year": 2027,
-        "total": 140807,
+        "total": 159851,
         "actual_ytd": 0,
-        "forecast_remainder": 140807,
+        "forecast_remainder": 159851,
         "months_actual": 0,
         "months_forecast": 12
       },
       "NaiveSeasonal": {
         "year": 2027,
-        "total": 91898,
+        "total": 105099,
         "actual_ytd": 0,
-        "forecast_remainder": 91898,
+        "forecast_remainder": 105099,
         "months_actual": 0,
         "months_forecast": 12
       },
       "NaiveMean": {
         "year": 2027,
-        "total": 27322,
+        "total": 27832,
         "actual_ytd": 0,
-        "forecast_remainder": 27322,
+        "forecast_remainder": 27832,
         "months_actual": 0,
         "months_forecast": 12
       },
       "Ensemble": {
         "year": 2027,
-        "total": 209870,
+        "total": 126043,
         "actual_ytd": 0,
-        "forecast_remainder": 209870,
+        "forecast_remainder": 126043,
         "months_actual": 0,
         "months_forecast": 12,
-        "lower_80": 191690,
-        "upper_80": 296868
+        "lower_80": 111724,
+        "upper_80": 179053
       }
     }
   },
   "monthly_intervals": {
-    "2026-11": {
-      "lower_80": 15643.0,
-      "upper_80": 15643.0,
-      "lower_95": 15643.0,
-      "upper_95": 15643.0
-    },
     "2026-12": {
-      "lower_80": 13489.04,
-      "upper_80": 26357.01,
-      "lower_95": 11959.1,
-      "upper_95": 31528.38
+      "lower_80": 12796.37,
+      "upper_80": 21646.15,
+      "lower_95": 12282.48,
+      "upper_95": 24997.16
     },
     "2027-01": {
-      "lower_80": 12572.0,
-      "upper_80": 30058.59,
-      "lower_95": 11220.56,
-      "upper_95": 33765.39
+      "lower_80": 11911.98,
+      "upper_80": 24336.81,
+      "lower_95": 11039.01,
+      "upper_95": 27164.75
     },
     "2027-02": {
-      "lower_80": 11329.44,
-      "upper_80": 30886.56,
-      "lower_95": 10333.61,
-      "upper_95": 35104.37
+      "lower_80": 9649.61,
+      "upper_80": 23136.62,
+      "lower_95": 8942.44,
+      "upper_95": 26235.13
     },
     "2027-03": {
-      "lower_80": 12975.13,
-      "upper_80": 36871.83,
-      "lower_95": 11940.11,
-      "upper_95": 43166.74
+      "lower_80": 9948.2,
+      "upper_80": 28343.05,
+      "lower_95": 9219.15,
+      "upper_95": 30845.03
     },
     "2027-04": {
-      "lower_80": 12507.68,
-      "upper_80": 37337.58,
-      "lower_95": 11509.94,
-      "upper_95": 41611.58
+      "lower_80": 8484.11,
+      "upper_80": 24781.5,
+      "lower_95": 7862.35,
+      "upper_95": 26930.96
     },
     "2027-05": {
-      "lower_80": 12310.48,
-      "upper_80": 37634.12,
-      "lower_95": 11159.92,
-      "upper_95": 44192.66
+      "lower_80": 7633.01,
+      "upper_80": 22995.28,
+      "lower_95": 7073.62,
+      "upper_95": 24625.32
     },
     "2027-06": {
-      "lower_80": 13317.69,
-      "upper_80": 41212.28,
-      "lower_95": 11813.39,
-      "upper_95": 50089.96
+      "lower_80": 7497.54,
+      "upper_80": 22607.43,
+      "lower_95": 6948.08,
+      "upper_95": 24351.66
     },
     "2027-07": {
-      "lower_80": 13671.15,
-      "upper_80": 43027.89,
-      "lower_95": 12333.83,
-      "upper_95": 52362.3
+      "lower_80": 7200.92,
+      "upper_80": 22206.7,
+      "lower_95": 6598.04,
+      "upper_95": 23744.55
     },
     "2027-08": {
-      "lower_80": 14169.91,
-      "upper_80": 44597.65,
-      "lower_95": 12783.8,
-      "upper_95": 59189.56
+      "lower_80": 6609.66,
+      "upper_80": 20384.51,
+      "lower_95": 6056.63,
+      "upper_95": 21796.16
     },
     "2027-09": {
-      "lower_80": 15257.07,
-      "upper_80": 48899.28,
-      "lower_95": 13764.62,
-      "upper_95": 63730.8
+      "lower_80": 7369.07,
+      "upper_80": 22900.14,
+      "lower_95": 6752.5,
+      "upper_95": 24300.4
     },
     "2027-10": {
-      "lower_80": 15244.47,
-      "upper_80": 49616.69,
-      "lower_95": 13753.25,
-      "upper_95": 63678.13
+      "lower_80": 6862.71,
+      "upper_80": 21326.58,
+      "lower_95": 6288.51,
+      "upper_95": 22630.63
     },
     "2027-11": {
-      "lower_80": 17037.89,
-      "upper_80": 56072.54,
-      "lower_95": 15371.24,
-      "upper_95": 71490.73
+      "lower_80": 7613.14,
+      "upper_80": 23658.63,
+      "lower_95": 6976.15,
+      "upper_95": 25105.27
     },
     "2027-12": {
-      "lower_80": 19614.41,
-      "upper_80": 64551.99,
-      "lower_95": 17695.72,
-      "upper_95": 84020.07
+      "lower_80": 9727.79,
+      "upper_80": 30230.13,
+      "lower_95": 8913.87,
+      "upper_95": 32078.6
     }
   },
   "cumulative_band": {
@@ -2244,16 +2222,12 @@
         "cumulative_total": 0
       },
       {
-        "date": "2026-11-30T05:33:51Z",
-        "cumulative_total": 105485
-      },
-      {
-        "date": "2026-12-01T00:00:00Z",
-        "cumulative_total": 105485
+        "date": "2026-12-01T13:29:41Z",
+        "cumulative_total": 107295
       },
       {
         "date": "2026-12-31T23:59:59Z",
-        "cumulative_total": 119344
+        "cumulative_total": 119881
       },
       {
         "date": "2027-01-01T00:00:00Z",
@@ -2261,51 +2235,51 @@
       },
       {
         "date": "2027-02-01T00:00:00Z",
-        "cumulative_total": 12572
+        "cumulative_total": 11912
       },
       {
         "date": "2027-03-01T00:00:00Z",
-        "cumulative_total": 23760
+        "cumulative_total": 22103
       },
       {
         "date": "2027-04-01T00:00:00Z",
-        "cumulative_total": 37192
+        "cumulative_total": 32560
       },
       {
         "date": "2027-05-01T00:00:00Z",
-        "cumulative_total": 51522
+        "cumulative_total": 41132
       },
       {
         "date": "2027-06-01T00:00:00Z",
-        "cumulative_total": 65327
+        "cumulative_total": 50381
       },
       {
         "date": "2027-07-01T00:00:00Z",
-        "cumulative_total": 79008
+        "cumulative_total": 58892
       },
       {
         "date": "2027-08-01T00:00:00Z",
-        "cumulative_total": 93360
+        "cumulative_total": 66904
       },
       {
         "date": "2027-09-01T00:00:00Z",
-        "cumulative_total": 110197
+        "cumulative_total": 73677
       },
       {
         "date": "2027-10-01T00:00:00Z",
-        "cumulative_total": 126777
+        "cumulative_total": 82979
       },
       {
         "date": "2027-11-01T00:00:00Z",
-        "cumulative_total": 145423
+        "cumulative_total": 90312
       },
       {
         "date": "2027-12-01T00:00:00Z",
-        "cumulative_total": 166297
+        "cumulative_total": 99407
       },
       {
         "date": "2027-12-31T23:59:59Z",
-        "cumulative_total": 191690
+        "cumulative_total": 111724
       }
     ],
     "upper": [
@@ -2314,16 +2288,12 @@
         "cumulative_total": 0
       },
       {
-        "date": "2026-11-30T05:33:51Z",
-        "cumulative_total": 105485
-      },
-      {
-        "date": "2026-12-01T00:00:00Z",
-        "cumulative_total": 105485
+        "date": "2026-12-01T13:29:41Z",
+        "cumulative_total": 107295
       },
       {
         "date": "2026-12-31T23:59:59Z",
-        "cumulative_total": 131191
+        "cumulative_total": 128731
       },
       {
         "date": "2027-01-01T00:00:00Z",
@@ -2331,58 +2301,58 @@
       },
       {
         "date": "2027-02-01T00:00:00Z",
-        "cumulative_total": 30059
+        "cumulative_total": 24336
       },
       {
         "date": "2027-03-01T00:00:00Z",
-        "cumulative_total": 55568
+        "cumulative_total": 47499
       },
       {
         "date": "2027-04-01T00:00:00Z",
-        "cumulative_total": 81675
+        "cumulative_total": 80212
       },
       {
         "date": "2027-05-01T00:00:00Z",
-        "cumulative_total": 112201
+        "cumulative_total": 102281
       },
       {
         "date": "2027-06-01T00:00:00Z",
-        "cumulative_total": 135075
+        "cumulative_total": 112021
       },
       {
         "date": "2027-07-01T00:00:00Z",
-        "cumulative_total": 150461
+        "cumulative_total": 120995
       },
       {
         "date": "2027-08-01T00:00:00Z",
-        "cumulative_total": 186907
+        "cumulative_total": 127741
       },
       {
         "date": "2027-09-01T00:00:00Z",
-        "cumulative_total": 196580
+        "cumulative_total": 131317
       },
       {
         "date": "2027-10-01T00:00:00Z",
-        "cumulative_total": 225357
+        "cumulative_total": 142212
       },
       {
         "date": "2027-11-01T00:00:00Z",
-        "cumulative_total": 250387
+        "cumulative_total": 156478
       },
       {
         "date": "2027-12-01T00:00:00Z",
-        "cumulative_total": 274167
+        "cumulative_total": 165642
       },
       {
         "date": "2027-12-31T23:59:59Z",
-        "cumulative_total": 296868
+        "cumulative_total": 179053
       }
     ]
   },
   "current_month_actual": {
-    "date": "2026-11",
-    "cve_count": 15643,
-    "cumulative_total": 105485
+    "date": "2026-12",
+    "cve_count": 210,
+    "cumulative_total": 107295
   },
   "actuals_cumulative": [
     {
@@ -2430,8 +2400,12 @@
       "cumulative_total": 89842
     },
     {
-      "date": "2026-11-30T05:33:51Z",
-      "cumulative_total": 105485
+      "date": "2026-12-01T00:00:00Z",
+      "cumulative_total": 107085
+    },
+    {
+      "date": "2026-12-01T13:29:41Z",
+      "cumulative_total": 107295
     }
   ],
   "cumulative_timelines": {
@@ -2441,16 +2415,12 @@
         "cumulative_total": 0
       },
       {
-        "date": "2026-11-30T05:33:51Z",
-        "cumulative_total": 105485
-      },
-      {
-        "date": "2026-12-01T00:00:00Z",
-        "cumulative_total": 105485
+        "date": "2026-12-01T13:29:41Z",
+        "cumulative_total": 107295
       },
       {
         "date": "2026-12-31T23:59:59Z",
-        "cumulative_total": 124138
+        "cumulative_total": 125784
       },
       {
         "date": "2027-01-01T00:00:00Z",
@@ -2458,51 +2428,51 @@
       },
       {
         "date": "2027-02-01T00:00:00Z",
-        "cumulative_total": 17411
+        "cumulative_total": 18055
       },
       {
         "date": "2027-03-01T00:00:00Z",
-        "cumulative_total": 34355
+        "cumulative_total": 35638
       },
       {
         "date": "2027-04-01T00:00:00Z",
-        "cumulative_total": 54257
+        "cumulative_total": 56306
       },
       {
         "date": "2027-05-01T00:00:00Z",
-        "cumulative_total": 73693
+        "cumulative_total": 76504
       },
       {
         "date": "2027-06-01T00:00:00Z",
-        "cumulative_total": 92627
+        "cumulative_total": 96193
       },
       {
         "date": "2027-07-01T00:00:00Z",
-        "cumulative_total": 112862
+        "cumulative_total": 117249
       },
       {
         "date": "2027-08-01T00:00:00Z",
-        "cumulative_total": 133496
+        "cumulative_total": 138734
       },
       {
         "date": "2027-09-01T00:00:00Z",
-        "cumulative_total": 154528
+        "cumulative_total": 160648
       },
       {
         "date": "2027-10-01T00:00:00Z",
-        "cumulative_total": 175958
+        "cumulative_total": 182991
       },
       {
         "date": "2027-11-01T00:00:00Z",
-        "cumulative_total": 196794
+        "cumulative_total": 204727
       },
       {
         "date": "2027-12-01T00:00:00Z",
-        "cumulative_total": 219019
+        "cumulative_total": 227925
       },
       {
         "date": "2027-12-31T23:59:59Z",
-        "cumulative_total": 242668
+        "cumulative_total": 252624
       }
     ],
     "Prophet_cumulative": [
@@ -2511,16 +2481,12 @@
         "cumulative_total": 0
       },
       {
-        "date": "2026-11-30T05:33:51Z",
-        "cumulative_total": 105485
-      },
-      {
-        "date": "2026-12-01T00:00:00Z",
-        "cumulative_total": 105485
+        "date": "2026-12-01T13:29:41Z",
+        "cumulative_total": 107295
       },
       {
         "date": "2026-12-31T23:59:59Z",
-        "cumulative_total": 115642
+        "cumulative_total": 118074
       },
       {
         "date": "2027-01-01T00:00:00Z",
@@ -2528,51 +2494,51 @@
       },
       {
         "date": "2027-02-01T00:00:00Z",
-        "cumulative_total": 9487
+        "cumulative_total": 10576
       },
       {
         "date": "2027-03-01T00:00:00Z",
-        "cumulative_total": 18785
+        "cumulative_total": 20953
       },
       {
         "date": "2027-04-01T00:00:00Z",
-        "cumulative_total": 30488
+        "cumulative_total": 34177
       },
       {
         "date": "2027-05-01T00:00:00Z",
-        "cumulative_total": 43010
+        "cumulative_total": 48461
       },
       {
         "date": "2027-06-01T00:00:00Z",
-        "cumulative_total": 53911
+        "cumulative_total": 60940
       },
       {
         "date": "2027-07-01T00:00:00Z",
-        "cumulative_total": 66368
+        "cumulative_total": 75258
       },
       {
         "date": "2027-08-01T00:00:00Z",
-        "cumulative_total": 80108
+        "cumulative_total": 91085
       },
       {
         "date": "2027-09-01T00:00:00Z",
-        "cumulative_total": 94086
+        "cumulative_total": 107189
       },
       {
         "date": "2027-10-01T00:00:00Z",
-        "cumulative_total": 107749
+        "cumulative_total": 122913
       },
       {
         "date": "2027-11-01T00:00:00Z",
-        "cumulative_total": 121410
+        "cumulative_total": 138673
       },
       {
         "date": "2027-12-01T00:00:00Z",
-        "cumulative_total": 134466
+        "cumulative_total": 155417
       },
       {
         "date": "2027-12-31T23:59:59Z",
-        "cumulative_total": 150471
+        "cumulative_total": 174277
       }
     ],
     "ExponentialSmoothing_cumulative": [
@@ -2581,16 +2547,12 @@
         "cumulative_total": 0
       },
       {
-        "date": "2026-11-30T05:33:51Z",
-        "cumulative_total": 105485
-      },
-      {
-        "date": "2026-12-01T00:00:00Z",
-        "cumulative_total": 105485
+        "date": "2026-12-01T13:29:41Z",
+        "cumulative_total": 107295
       },
       {
         "date": "2026-12-31T23:59:59Z",
-        "cumulative_total": 121751
+        "cumulative_total": 124659
       },
       {
         "date": "2027-01-01T00:00:00Z",
@@ -2598,51 +2560,51 @@
       },
       {
         "date": "2027-02-01T00:00:00Z",
-        "cumulative_total": 14852
+        "cumulative_total": 16575
       },
       {
         "date": "2027-03-01T00:00:00Z",
-        "cumulative_total": 28996
+        "cumulative_total": 32360
       },
       {
         "date": "2027-04-01T00:00:00Z",
-        "cumulative_total": 45262
+        "cumulative_total": 50513
       },
       {
         "date": "2027-05-01T00:00:00Z",
-        "cumulative_total": 60821
+        "cumulative_total": 67877
       },
       {
         "date": "2027-06-01T00:00:00Z",
-        "cumulative_total": 75673
+        "cumulative_total": 84452
       },
       {
         "date": "2027-07-01T00:00:00Z",
-        "cumulative_total": 91232
+        "cumulative_total": 101816
       },
       {
         "date": "2027-08-01T00:00:00Z",
-        "cumulative_total": 106791
+        "cumulative_total": 119180
       },
       {
         "date": "2027-09-01T00:00:00Z",
-        "cumulative_total": 122350
+        "cumulative_total": 136544
       },
       {
         "date": "2027-10-01T00:00:00Z",
-        "cumulative_total": 137909
+        "cumulative_total": 153908
       },
       {
         "date": "2027-11-01T00:00:00Z",
-        "cumulative_total": 152761
+        "cumulative_total": 170483
       },
       {
         "date": "2027-12-01T00:00:00Z",
-        "cumulative_total": 168320
+        "cumulative_total": 187847
       },
       {
         "date": "2027-12-31T23:59:59Z",
-        "cumulative_total": 184586
+        "cumulative_total": 206000
       }
     ],
     "TBATS_cumulative": [
@@ -2651,16 +2613,12 @@
         "cumulative_total": 0
       },
       {
-        "date": "2026-11-30T05:33:51Z",
-        "cumulative_total": 105485
-      },
-      {
-        "date": "2026-12-01T00:00:00Z",
-        "cumulative_total": 105485
+        "date": "2026-12-01T13:29:41Z",
+        "cumulative_total": 107295
       },
       {
         "date": "2026-12-31T23:59:59Z",
-        "cumulative_total": 122491
+        "cumulative_total": 126283
       },
       {
         "date": "2027-01-01T00:00:00Z",
@@ -2668,51 +2626,51 @@
       },
       {
         "date": "2027-02-01T00:00:00Z",
-        "cumulative_total": 16614
+        "cumulative_total": 19966
       },
       {
         "date": "2027-03-01T00:00:00Z",
-        "cumulative_total": 33531
+        "cumulative_total": 40902
       },
       {
         "date": "2027-04-01T00:00:00Z",
-        "cumulative_total": 54307
+        "cumulative_total": 67369
       },
       {
         "date": "2027-05-01T00:00:00Z",
-        "cumulative_total": 75502
+        "cumulative_total": 95125
       },
       {
         "date": "2027-06-01T00:00:00Z",
-        "cumulative_total": 97051
+        "cumulative_total": 124072
       },
       {
         "date": "2027-07-01T00:00:00Z",
-        "cumulative_total": 121068
+        "cumulative_total": 157077
       },
       {
         "date": "2027-08-01T00:00:00Z",
-        "cumulative_total": 146593
+        "cumulative_total": 192870
       },
       {
         "date": "2027-09-01T00:00:00Z",
-        "cumulative_total": 173703
+        "cumulative_total": 231574
       },
       {
         "date": "2027-10-01T00:00:00Z",
-        "cumulative_total": 202483
+        "cumulative_total": 273347
       },
       {
         "date": "2027-11-01T00:00:00Z",
-        "cumulative_total": 231639
+        "cumulative_total": 316346
       },
       {
         "date": "2027-12-01T00:00:00Z",
-        "cumulative_total": 264050
+        "cumulative_total": 364919
       },
       {
         "date": "2027-12-31T23:59:59Z",
-        "cumulative_total": 299994
+        "cumulative_total": 419691
       }
     ],
     "XGBoost_cumulative": [
@@ -2721,16 +2679,12 @@
         "cumulative_total": 0
       },
       {
-        "date": "2026-11-30T05:33:51Z",
-        "cumulative_total": 105485
-      },
-      {
-        "date": "2026-12-01T00:00:00Z",
-        "cumulative_total": 105485
+        "date": "2026-12-01T13:29:41Z",
+        "cumulative_total": 107295
       },
       {
         "date": "2026-12-31T23:59:59Z",
-        "cumulative_total": 120596
+        "cumulative_total": 123292
       },
       {
         "date": "2027-01-01T00:00:00Z",
@@ -2738,51 +2692,51 @@
       },
       {
         "date": "2027-02-01T00:00:00Z",
-        "cumulative_total": 12987
+        "cumulative_total": 14978
       },
       {
         "date": "2027-03-01T00:00:00Z",
-        "cumulative_total": 25654
+        "cumulative_total": 29330
       },
       {
         "date": "2027-04-01T00:00:00Z",
-        "cumulative_total": 40453
+        "cumulative_total": 44800
       },
       {
         "date": "2027-05-01T00:00:00Z",
-        "cumulative_total": 54226
+        "cumulative_total": 60720
       },
       {
         "date": "2027-06-01T00:00:00Z",
-        "cumulative_total": 67467
+        "cumulative_total": 76044
       },
       {
         "date": "2027-07-01T00:00:00Z",
-        "cumulative_total": 81319
+        "cumulative_total": 91892
       },
       {
         "date": "2027-08-01T00:00:00Z",
-        "cumulative_total": 95091
+        "cumulative_total": 107789
       },
       {
         "date": "2027-09-01T00:00:00Z",
-        "cumulative_total": 107923
+        "cumulative_total": 122335
       },
       {
         "date": "2027-10-01T00:00:00Z",
-        "cumulative_total": 120382
+        "cumulative_total": 136686
       },
       {
         "date": "2027-11-01T00:00:00Z",
-        "cumulative_total": 133203
+        "cumulative_total": 151055
       },
       {
         "date": "2027-12-01T00:00:00Z",
-        "cumulative_total": 146939
+        "cumulative_total": 166995
       },
       {
         "date": "2027-12-31T23:59:59Z",
-        "cumulative_total": 161299
+        "cumulative_total": 183653
       }
     ],
     "LightGBM_cumulative": [
@@ -2791,16 +2745,12 @@
         "cumulative_total": 0
       },
       {
-        "date": "2026-11-30T05:33:51Z",
-        "cumulative_total": 105485
-      },
-      {
-        "date": "2026-12-01T00:00:00Z",
-        "cumulative_total": 105485
+        "date": "2026-12-01T13:29:41Z",
+        "cumulative_total": 107295
       },
       {
         "date": "2026-12-31T23:59:59Z",
-        "cumulative_total": 113151
+        "cumulative_total": 114555
       },
       {
         "date": "2027-01-01T00:00:00Z",
@@ -2808,51 +2758,51 @@
       },
       {
         "date": "2027-02-01T00:00:00Z",
-        "cumulative_total": 7000
+        "cumulative_total": 7850
       },
       {
         "date": "2027-03-01T00:00:00Z",
-        "cumulative_total": 13666
+        "cumulative_total": 15327
       },
       {
         "date": "2027-04-01T00:00:00Z",
-        "cumulative_total": 21332
+        "cumulative_total": 23690
       },
       {
         "date": "2027-05-01T00:00:00Z",
-        "cumulative_total": 28665
+        "cumulative_total": 31910
       },
       {
         "date": "2027-06-01T00:00:00Z",
-        "cumulative_total": 35665
+        "cumulative_total": 39756
       },
       {
         "date": "2027-07-01T00:00:00Z",
-        "cumulative_total": 42998
+        "cumulative_total": 47976
       },
       {
         "date": "2027-08-01T00:00:00Z",
-        "cumulative_total": 50331
+        "cumulative_total": 56196
       },
       {
         "date": "2027-09-01T00:00:00Z",
-        "cumulative_total": 57664
+        "cumulative_total": 64416
       },
       {
         "date": "2027-10-01T00:00:00Z",
-        "cumulative_total": 64997
+        "cumulative_total": 72636
       },
       {
         "date": "2027-11-01T00:00:00Z",
-        "cumulative_total": 71997
+        "cumulative_total": 80482
       },
       {
         "date": "2027-12-01T00:00:00Z",
-        "cumulative_total": 79330
+        "cumulative_total": 88702
       },
       {
         "date": "2027-12-31T23:59:59Z",
-        "cumulative_total": 86996
+        "cumulative_total": 97295
       }
     ],
     "CatBoost_cumulative": [
@@ -2861,16 +2811,12 @@
         "cumulative_total": 0
       },
       {
-        "date": "2026-11-30T05:33:51Z",
-        "cumulative_total": 105485
-      },
-      {
-        "date": "2026-12-01T00:00:00Z",
-        "cumulative_total": 105485
+        "date": "2026-12-01T13:29:41Z",
+        "cumulative_total": 107295
       },
       {
         "date": "2026-12-31T23:59:59Z",
-        "cumulative_total": 121161
+        "cumulative_total": 123344
       },
       {
         "date": "2027-01-01T00:00:00Z",
@@ -2878,51 +2824,51 @@
       },
       {
         "date": "2027-02-01T00:00:00Z",
-        "cumulative_total": 14464
+        "cumulative_total": 13932
       },
       {
         "date": "2027-03-01T00:00:00Z",
-        "cumulative_total": 28344
+        "cumulative_total": 26888
       },
       {
         "date": "2027-04-01T00:00:00Z",
-        "cumulative_total": 44059
+        "cumulative_total": 42290
       },
       {
         "date": "2027-05-01T00:00:00Z",
-        "cumulative_total": 59990
+        "cumulative_total": 58361
       },
       {
         "date": "2027-06-01T00:00:00Z",
-        "cumulative_total": 75114
+        "cumulative_total": 74280
       },
       {
         "date": "2027-07-01T00:00:00Z",
-        "cumulative_total": 89743
+        "cumulative_total": 89438
       },
       {
         "date": "2027-08-01T00:00:00Z",
-        "cumulative_total": 105192
+        "cumulative_total": 105535
       },
       {
         "date": "2027-09-01T00:00:00Z",
-        "cumulative_total": 120403
+        "cumulative_total": 121259
       },
       {
         "date": "2027-10-01T00:00:00Z",
-        "cumulative_total": 135680
+        "cumulative_total": 137495
       },
       {
         "date": "2027-11-01T00:00:00Z",
-        "cumulative_total": 150262
+        "cumulative_total": 152790
       },
       {
         "date": "2027-12-01T00:00:00Z",
-        "cumulative_total": 165326
+        "cumulative_total": 168453
       },
       {
         "date": "2027-12-31T23:59:59Z",
-        "cumulative_total": 181293
+        "cumulative_total": 185432
       }
     ],
     "RandomForest_cumulative": [
@@ -2931,16 +2877,12 @@
         "cumulative_total": 0
       },
       {
-        "date": "2026-11-30T05:33:51Z",
-        "cumulative_total": 105485
-      },
-      {
-        "date": "2026-12-01T00:00:00Z",
-        "cumulative_total": 105485
+        "date": "2026-12-01T13:29:41Z",
+        "cumulative_total": 107295
       },
       {
         "date": "2026-12-31T23:59:59Z",
-        "cumulative_total": 116411
+        "cumulative_total": 119082
       },
       {
         "date": "2027-01-01T00:00:00Z",
@@ -2948,51 +2890,51 @@
       },
       {
         "date": "2027-02-01T00:00:00Z",
-        "cumulative_total": 10504
+        "cumulative_total": 11548
       },
       {
         "date": "2027-03-01T00:00:00Z",
-        "cumulative_total": 20550
+        "cumulative_total": 22652
       },
       {
         "date": "2027-04-01T00:00:00Z",
-        "cumulative_total": 32405
+        "cumulative_total": 35915
       },
       {
         "date": "2027-05-01T00:00:00Z",
-        "cumulative_total": 43931
+        "cumulative_total": 48904
       },
       {
         "date": "2027-06-01T00:00:00Z",
-        "cumulative_total": 55044
+        "cumulative_total": 61416
       },
       {
         "date": "2027-07-01T00:00:00Z",
-        "cumulative_total": 66678
+        "cumulative_total": 74575
       },
       {
         "date": "2027-08-01T00:00:00Z",
-        "cumulative_total": 78337
+        "cumulative_total": 87815
       },
       {
         "date": "2027-09-01T00:00:00Z",
-        "cumulative_total": 89918
+        "cumulative_total": 101037
       },
       {
         "date": "2027-10-01T00:00:00Z",
-        "cumulative_total": 101609
+        "cumulative_total": 114268
       },
       {
         "date": "2027-11-01T00:00:00Z",
-        "cumulative_total": 112772
+        "cumulative_total": 126906
       },
       {
         "date": "2027-12-01T00:00:00Z",
-        "cumulative_total": 124467
+        "cumulative_total": 140166
       },
       {
         "date": "2027-12-31T23:59:59Z",
-        "cumulative_total": 136693
+        "cumulative_total": 154085
       }
     ],
     "LinearRegression_cumulative": [
@@ -3001,16 +2943,12 @@
         "cumulative_total": 0
       },
       {
-        "date": "2026-11-30T05:33:51Z",
-        "cumulative_total": 105485
-      },
-      {
-        "date": "2026-12-01T00:00:00Z",
-        "cumulative_total": 105485
+        "date": "2026-12-01T13:29:41Z",
+        "cumulative_total": 107295
       },
       {
         "date": "2026-12-31T23:59:59Z",
-        "cumulative_total": 120351
+        "cumulative_total": 122807
       },
       {
         "date": "2027-01-01T00:00:00Z",
@@ -3018,51 +2956,51 @@
       },
       {
         "date": "2027-02-01T00:00:00Z",
-        "cumulative_total": 13289
+        "cumulative_total": 14836
       },
       {
         "date": "2027-03-01T00:00:00Z",
-        "cumulative_total": 23912
+        "cumulative_total": 26854
       },
       {
         "date": "2027-04-01T00:00:00Z",
-        "cumulative_total": 34958
+        "cumulative_total": 39244
       },
       {
         "date": "2027-05-01T00:00:00Z",
-        "cumulative_total": 44438
+        "cumulative_total": 49811
       },
       {
         "date": "2027-06-01T00:00:00Z",
-        "cumulative_total": 53080
+        "cumulative_total": 59318
       },
       {
         "date": "2027-07-01T00:00:00Z",
-        "cumulative_total": 61724
+        "cumulative_total": 68656
       },
       {
         "date": "2027-08-01T00:00:00Z",
-        "cumulative_total": 70299
+        "cumulative_total": 77761
       },
       {
         "date": "2027-09-01T00:00:00Z",
-        "cumulative_total": 78534
+        "cumulative_total": 86119
       },
       {
         "date": "2027-10-01T00:00:00Z",
-        "cumulative_total": 87810
+        "cumulative_total": 95437
       },
       {
         "date": "2027-11-01T00:00:00Z",
-        "cumulative_total": 96678
+        "cumulative_total": 104115
       },
       {
         "date": "2027-12-01T00:00:00Z",
-        "cumulative_total": 106765
+        "cumulative_total": 113742
       },
       {
         "date": "2027-12-31T23:59:59Z",
-        "cumulative_total": 119746
+        "cumulative_total": 126043
       }
     ],
     "AutoARIMA_cumulative": [
@@ -3071,16 +3009,12 @@
         "cumulative_total": 0
       },
       {
-        "date": "2026-11-30T05:33:51Z",
-        "cumulative_total": 105485
-      },
-      {
-        "date": "2026-12-01T00:00:00Z",
-        "cumulative_total": 105485
+        "date": "2026-12-01T13:29:41Z",
+        "cumulative_total": 107295
       },
       {
         "date": "2026-12-31T23:59:59Z",
-        "cumulative_total": 121642
+        "cumulative_total": 124332
       },
       {
         "date": "2027-01-01T00:00:00Z",
@@ -3088,51 +3022,51 @@
       },
       {
         "date": "2027-02-01T00:00:00Z",
-        "cumulative_total": 15060
+        "cumulative_total": 16623
       },
       {
         "date": "2027-03-01T00:00:00Z",
-        "cumulative_total": 29697
+        "cumulative_total": 32798
       },
       {
         "date": "2027-04-01T00:00:00Z",
-        "cumulative_total": 46867
+        "cumulative_total": 51794
       },
       {
         "date": "2027-05-01T00:00:00Z",
-        "cumulative_total": 63614
+        "cumulative_total": 70343
       },
       {
         "date": "2027-06-01T00:00:00Z",
-        "cumulative_total": 79908
+        "cumulative_total": 88411
       },
       {
         "date": "2027-07-01T00:00:00Z",
-        "cumulative_total": 97300
+        "cumulative_total": 107718
       },
       {
         "date": "2027-08-01T00:00:00Z",
-        "cumulative_total": 115014
+        "cumulative_total": 127403
       },
       {
         "date": "2027-09-01T00:00:00Z",
-        "cumulative_total": 133049
+        "cumulative_total": 147466
       },
       {
         "date": "2027-10-01T00:00:00Z",
-        "cumulative_total": 151404
+        "cumulative_total": 167907
       },
       {
         "date": "2027-11-01T00:00:00Z",
-        "cumulative_total": 169230
+        "cumulative_total": 187778
       },
       {
         "date": "2027-12-01T00:00:00Z",
-        "cumulative_total": 188223
+        "cumulative_total": 208971
       },
       {
         "date": "2027-12-31T23:59:59Z",
-        "cumulative_total": 208411
+        "cumulative_total": 231520
       }
     ],
     "Theta_cumulative": [
@@ -3141,16 +3075,12 @@
         "cumulative_total": 0
       },
       {
-        "date": "2026-11-30T05:33:51Z",
-        "cumulative_total": 105485
-      },
-      {
-        "date": "2026-12-01T00:00:00Z",
-        "cumulative_total": 105485
+        "date": "2026-12-01T13:29:41Z",
+        "cumulative_total": 107295
       },
       {
         "date": "2026-12-31T23:59:59Z",
-        "cumulative_total": 121576
+        "cumulative_total": 124305
       },
       {
         "date": "2027-01-01T00:00:00Z",
@@ -3158,51 +3088,51 @@
       },
       {
         "date": "2027-02-01T00:00:00Z",
-        "cumulative_total": 14830
+        "cumulative_total": 16398
       },
       {
         "date": "2027-03-01T00:00:00Z",
-        "cumulative_total": 29085
+        "cumulative_total": 32168
       },
       {
         "date": "2027-04-01T00:00:00Z",
-        "cumulative_total": 45626
+        "cumulative_total": 50477
       },
       {
         "date": "2027-05-01T00:00:00Z",
-        "cumulative_total": 61589
+        "cumulative_total": 68154
       },
       {
         "date": "2027-06-01T00:00:00Z",
-        "cumulative_total": 76959
+        "cumulative_total": 85182
       },
       {
         "date": "2027-07-01T00:00:00Z",
-        "cumulative_total": 93198
+        "cumulative_total": 103181
       },
       {
         "date": "2027-08-01T00:00:00Z",
-        "cumulative_total": 109572
+        "cumulative_total": 121339
       },
       {
         "date": "2027-09-01T00:00:00Z",
-        "cumulative_total": 126081
+        "cumulative_total": 139654
       },
       {
         "date": "2027-10-01T00:00:00Z",
-        "cumulative_total": 142722
+        "cumulative_total": 158124
       },
       {
         "date": "2027-11-01T00:00:00Z",
-        "cumulative_total": 158731
+        "cumulative_total": 175900
       },
       {
         "date": "2027-12-01T00:00:00Z",
-        "cumulative_total": 175632
+        "cumulative_total": 194674
       },
       {
         "date": "2027-12-31T23:59:59Z",
-        "cumulative_total": 193435
+        "cumulative_total": 214458
       }
     ],
     "FourTheta_cumulative": [
@@ -3211,16 +3141,12 @@
         "cumulative_total": 0
       },
       {
-        "date": "2026-11-30T05:33:51Z",
-        "cumulative_total": 105485
-      },
-      {
-        "date": "2026-12-01T00:00:00Z",
-        "cumulative_total": 105485
+        "date": "2026-12-01T13:29:41Z",
+        "cumulative_total": 107295
       },
       {
         "date": "2026-12-31T23:59:59Z",
-        "cumulative_total": 121228
+        "cumulative_total": 124047
       },
       {
         "date": "2027-01-01T00:00:00Z",
@@ -3228,51 +3154,51 @@
       },
       {
         "date": "2027-02-01T00:00:00Z",
-        "cumulative_total": 14510
+        "cumulative_total": 16150
       },
       {
         "date": "2027-03-01T00:00:00Z",
-        "cumulative_total": 28456
+        "cumulative_total": 31681
       },
       {
         "date": "2027-04-01T00:00:00Z",
-        "cumulative_total": 44640
+        "cumulative_total": 49712
       },
       {
         "date": "2027-05-01T00:00:00Z",
-        "cumulative_total": 60258
+        "cumulative_total": 67121
       },
       {
         "date": "2027-06-01T00:00:00Z",
-        "cumulative_total": 75295
+        "cumulative_total": 83891
       },
       {
         "date": "2027-07-01T00:00:00Z",
-        "cumulative_total": 91183
+        "cumulative_total": 101618
       },
       {
         "date": "2027-08-01T00:00:00Z",
-        "cumulative_total": 107203
+        "cumulative_total": 119501
       },
       {
         "date": "2027-09-01T00:00:00Z",
-        "cumulative_total": 123355
+        "cumulative_total": 137538
       },
       {
         "date": "2027-10-01T00:00:00Z",
-        "cumulative_total": 139636
+        "cumulative_total": 155728
       },
       {
         "date": "2027-11-01T00:00:00Z",
-        "cumulative_total": 155299
+        "cumulative_total": 173235
       },
       {
         "date": "2027-12-01T00:00:00Z",
-        "cumulative_total": 171835
+        "cumulative_total": 191725
       },
       {
         "date": "2027-12-31T23:59:59Z",
-        "cumulative_total": 189253
+        "cumulative_total": 211209
       }
     ],
     "KalmanFilter_cumulative": [
@@ -3281,16 +3207,12 @@
         "cumulative_total": 0
       },
       {
-        "date": "2026-11-30T05:33:51Z",
-        "cumulative_total": 105485
-      },
-      {
-        "date": "2026-12-01T00:00:00Z",
-        "cumulative_total": 105485
+        "date": "2026-12-01T13:29:41Z",
+        "cumulative_total": 107295
       },
       {
         "date": "2026-12-31T23:59:59Z",
-        "cumulative_total": 121601
+        "cumulative_total": 124816
       },
       {
         "date": "2027-01-01T00:00:00Z",
@@ -3298,51 +3220,51 @@
       },
       {
         "date": "2027-02-01T00:00:00Z",
-        "cumulative_total": 14471
+        "cumulative_total": 16915
       },
       {
         "date": "2027-03-01T00:00:00Z",
-        "cumulative_total": 27618
+        "cumulative_total": 33071
       },
       {
         "date": "2027-04-01T00:00:00Z",
-        "cumulative_total": 42664
+        "cumulative_total": 51431
       },
       {
         "date": "2027-05-01T00:00:00Z",
-        "cumulative_total": 57143
+        "cumulative_total": 69237
       },
       {
         "date": "2027-06-01T00:00:00Z",
-        "cumulative_total": 70829
+        "cumulative_total": 86370
       },
       {
         "date": "2027-07-01T00:00:00Z",
-        "cumulative_total": 85343
+        "cumulative_total": 104464
       },
       {
         "date": "2027-08-01T00:00:00Z",
-        "cumulative_total": 100000
+        "cumulative_total": 122835
       },
       {
         "date": "2027-09-01T00:00:00Z",
-        "cumulative_total": 114821
+        "cumulative_total": 141480
       },
       {
         "date": "2027-10-01T00:00:00Z",
-        "cumulative_total": 129853
+        "cumulative_total": 160404
       },
       {
         "date": "2027-11-01T00:00:00Z",
-        "cumulative_total": 144449
+        "cumulative_total": 178802
       },
       {
         "date": "2027-12-01T00:00:00Z",
-        "cumulative_total": 159970
+        "cumulative_total": 198419
       },
       {
         "date": "2027-12-31T23:59:59Z",
-        "cumulative_total": 176497
+        "cumulative_total": 219314
       }
     ],
     "Croston_cumulative": [
@@ -3351,16 +3273,12 @@
         "cumulative_total": 0
       },
       {
-        "date": "2026-11-30T05:33:51Z",
-        "cumulative_total": 105485
-      },
-      {
-        "date": "2026-12-01T00:00:00Z",
-        "cumulative_total": 105485
+        "date": "2026-12-01T13:29:41Z",
+        "cumulative_total": 107295
       },
       {
         "date": "2026-12-31T23:59:59Z",
-        "cumulative_total": 117893
+        "cumulative_total": 120769
       },
       {
         "date": "2027-01-01T00:00:00Z",
@@ -3368,51 +3286,51 @@
       },
       {
         "date": "2027-02-01T00:00:00Z",
-        "cumulative_total": 11329
+        "cumulative_total": 12862
       },
       {
         "date": "2027-03-01T00:00:00Z",
-        "cumulative_total": 22119
+        "cumulative_total": 25111
       },
       {
         "date": "2027-04-01T00:00:00Z",
-        "cumulative_total": 34527
+        "cumulative_total": 39197
       },
       {
         "date": "2027-05-01T00:00:00Z",
-        "cumulative_total": 46396
+        "cumulative_total": 52671
       },
       {
         "date": "2027-06-01T00:00:00Z",
-        "cumulative_total": 57725
+        "cumulative_total": 65533
       },
       {
         "date": "2027-07-01T00:00:00Z",
-        "cumulative_total": 69594
+        "cumulative_total": 79007
       },
       {
         "date": "2027-08-01T00:00:00Z",
-        "cumulative_total": 81463
+        "cumulative_total": 92481
       },
       {
         "date": "2027-09-01T00:00:00Z",
-        "cumulative_total": 93332
+        "cumulative_total": 105955
       },
       {
         "date": "2027-10-01T00:00:00Z",
-        "cumulative_total": 105201
+        "cumulative_total": 119429
       },
       {
         "date": "2027-11-01T00:00:00Z",
-        "cumulative_total": 116530
+        "cumulative_total": 132291
       },
       {
         "date": "2027-12-01T00:00:00Z",
-        "cumulative_total": 128399
+        "cumulative_total": 145765
       },
       {
         "date": "2027-12-31T23:59:59Z",
-        "cumulative_total": 140807
+        "cumulative_total": 159851
       }
     ],
     "NaiveSeasonal_cumulative": [
@@ -3421,16 +3339,12 @@
         "cumulative_total": 0
       },
       {
-        "date": "2026-11-30T05:33:51Z",
-        "cumulative_total": 105485
-      },
-      {
-        "date": "2026-12-01T00:00:00Z",
-        "cumulative_total": 105485
+        "date": "2026-12-01T13:29:41Z",
+        "cumulative_total": 107295
       },
       {
         "date": "2026-12-31T23:59:59Z",
-        "cumulative_total": 111059
+        "cumulative_total": 112681
       },
       {
         "date": "2027-01-01T00:00:00Z",
@@ -3438,51 +3352,51 @@
       },
       {
         "date": "2027-02-01T00:00:00Z",
-        "cumulative_total": 4216
+        "cumulative_total": 4243
       },
       {
         "date": "2027-03-01T00:00:00Z",
-        "cumulative_total": 8895
+        "cumulative_total": 8966
       },
       {
         "date": "2027-04-01T00:00:00Z",
-        "cumulative_total": 15374
+        "cumulative_total": 15531
       },
       {
         "date": "2027-05-01T00:00:00Z",
-        "cumulative_total": 21197
+        "cumulative_total": 21424
       },
       {
         "date": "2027-06-01T00:00:00Z",
-        "cumulative_total": 27941
+        "cumulative_total": 28276
       },
       {
         "date": "2027-07-01T00:00:00Z",
-        "cumulative_total": 35570
+        "cumulative_total": 36039
       },
       {
         "date": "2027-08-01T00:00:00Z",
-        "cumulative_total": 44294
+        "cumulative_total": 44941
       },
       {
         "date": "2027-09-01T00:00:00Z",
-        "cumulative_total": 55614
+        "cumulative_total": 56553
       },
       {
         "date": "2027-10-01T00:00:00Z",
-        "cumulative_total": 68385
+        "cumulative_total": 69686
       },
       {
         "date": "2027-11-01T00:00:00Z",
-        "cumulative_total": 81916
+        "cumulative_total": 83630
       },
       {
         "date": "2027-12-01T00:00:00Z",
-        "cumulative_total": 85946
+        "cumulative_total": 98916
       },
       {
         "date": "2027-12-31T23:59:59Z",
-        "cumulative_total": 91898
+        "cumulative_total": 105099
       }
     ],
     "NaiveMean_cumulative": [
@@ -3491,16 +3405,12 @@
         "cumulative_total": 0
       },
       {
-        "date": "2026-11-30T05:33:51Z",
-        "cumulative_total": 105485
-      },
-      {
-        "date": "2026-12-01T00:00:00Z",
-        "cumulative_total": 105485
+        "date": "2026-12-01T13:29:41Z",
+        "cumulative_total": 107295
       },
       {
         "date": "2026-12-31T23:59:59Z",
-        "cumulative_total": 107893
+        "cumulative_total": 109641
       },
       {
         "date": "2027-01-01T00:00:00Z",
@@ -3508,51 +3418,51 @@
       },
       {
         "date": "2027-02-01T00:00:00Z",
-        "cumulative_total": 2198
+        "cumulative_total": 2239
       },
       {
         "date": "2027-03-01T00:00:00Z",
-        "cumulative_total": 4292
+        "cumulative_total": 4372
       },
       {
         "date": "2027-04-01T00:00:00Z",
-        "cumulative_total": 6700
+        "cumulative_total": 6825
       },
       {
         "date": "2027-05-01T00:00:00Z",
-        "cumulative_total": 9003
+        "cumulative_total": 9171
       },
       {
         "date": "2027-06-01T00:00:00Z",
-        "cumulative_total": 11201
+        "cumulative_total": 11410
       },
       {
         "date": "2027-07-01T00:00:00Z",
-        "cumulative_total": 13504
+        "cumulative_total": 13756
       },
       {
         "date": "2027-08-01T00:00:00Z",
-        "cumulative_total": 15807
+        "cumulative_total": 16102
       },
       {
         "date": "2027-09-01T00:00:00Z",
-        "cumulative_total": 18110
+        "cumulative_total": 18448
       },
       {
         "date": "2027-10-01T00:00:00Z",
-        "cumulative_total": 20413
+        "cumulative_total": 20794
       },
       {
         "date": "2027-11-01T00:00:00Z",
-        "cumulative_total": 22611
+        "cumulative_total": 23033
       },
       {
         "date": "2027-12-01T00:00:00Z",
-        "cumulative_total": 24914
+        "cumulative_total": 25379
       },
       {
         "date": "2027-12-31T23:59:59Z",
-        "cumulative_total": 27322
+        "cumulative_total": 27832
       }
     ],
     "Ensemble_cumulative": [
@@ -3561,16 +3471,12 @@
         "cumulative_total": 0
       },
       {
-        "date": "2026-11-30T05:33:51Z",
-        "cumulative_total": 105485
-      },
-      {
-        "date": "2026-12-01T00:00:00Z",
-        "cumulative_total": 105485
+        "date": "2026-12-01T13:29:41Z",
+        "cumulative_total": 107295
       },
       {
         "date": "2026-12-31T23:59:59Z",
-        "cumulative_total": 121421
+        "cumulative_total": 122807
       },
       {
         "date": "2027-01-01T00:00:00Z",
@@ -3578,1055 +3484,987 @@
       },
       {
         "date": "2027-02-01T00:00:00Z",
-        "cumulative_total": 14952
+        "cumulative_total": 14836
       },
       {
         "date": "2027-03-01T00:00:00Z",
-        "cumulative_total": 28722
+        "cumulative_total": 26854
       },
       {
         "date": "2027-04-01T00:00:00Z",
-        "cumulative_total": 44633
+        "cumulative_total": 39244
       },
       {
         "date": "2027-05-01T00:00:00Z",
-        "cumulative_total": 59970
+        "cumulative_total": 49811
       },
       {
         "date": "2027-06-01T00:00:00Z",
-        "cumulative_total": 75066
+        "cumulative_total": 59318
       },
       {
         "date": "2027-07-01T00:00:00Z",
-        "cumulative_total": 91397
+        "cumulative_total": 68656
       },
       {
         "date": "2027-08-01T00:00:00Z",
-        "cumulative_total": 108447
+        "cumulative_total": 77761
       },
       {
         "date": "2027-09-01T00:00:00Z",
-        "cumulative_total": 126119
+        "cumulative_total": 86119
       },
       {
         "date": "2027-10-01T00:00:00Z",
-        "cumulative_total": 145147
+        "cumulative_total": 95437
       },
       {
         "date": "2027-11-01T00:00:00Z",
-        "cumulative_total": 164159
+        "cumulative_total": 104115
       },
       {
         "date": "2027-12-01T00:00:00Z",
-        "cumulative_total": 185408
+        "cumulative_total": 113742
       },
       {
         "date": "2027-12-31T23:59:59Z",
-        "cumulative_total": 209870
+        "cumulative_total": 126043
       }
     ]
   },
   "forecasts": {
     "NaiveDrift": [
       {
-        "date": "2026-11",
-        "cve_count": 15643
-      },
-      {
         "date": "2026-12",
-        "cve_count": 18653
+        "cve_count": 18699
       },
       {
         "date": "2027-01",
-        "cve_count": 17411
+        "cve_count": 18055
       },
       {
         "date": "2027-02",
-        "cve_count": 16944
+        "cve_count": 17583
       },
       {
         "date": "2027-03",
-        "cve_count": 19902
+        "cve_count": 20668
       },
       {
         "date": "2027-04",
-        "cve_count": 19436
+        "cve_count": 20198
       },
       {
         "date": "2027-05",
-        "cve_count": 18934
+        "cve_count": 19689
       },
       {
         "date": "2027-06",
-        "cve_count": 20235
+        "cve_count": 21056
       },
       {
         "date": "2027-07",
-        "cve_count": 20634
+        "cve_count": 21485
       },
       {
         "date": "2027-08",
-        "cve_count": 21032
+        "cve_count": 21914
       },
       {
         "date": "2027-09",
-        "cve_count": 21430
+        "cve_count": 22343
       },
       {
         "date": "2027-10",
-        "cve_count": 20836
+        "cve_count": 21736
       },
       {
         "date": "2027-11",
-        "cve_count": 22225
+        "cve_count": 23198
       },
       {
         "date": "2027-12",
-        "cve_count": 23649
+        "cve_count": 24699
       }
     ],
     "Prophet": [
       {
-        "date": "2026-11",
-        "cve_count": 15643
-      },
-      {
         "date": "2026-12",
-        "cve_count": 10157
+        "cve_count": 10989
       },
       {
         "date": "2027-01",
-        "cve_count": 9487
+        "cve_count": 10576
       },
       {
         "date": "2027-02",
-        "cve_count": 9298
+        "cve_count": 10377
       },
       {
         "date": "2027-03",
-        "cve_count": 11703
+        "cve_count": 13224
       },
       {
         "date": "2027-04",
-        "cve_count": 12522
+        "cve_count": 14284
       },
       {
         "date": "2027-05",
-        "cve_count": 10901
+        "cve_count": 12479
       },
       {
         "date": "2027-06",
-        "cve_count": 12457
+        "cve_count": 14318
       },
       {
         "date": "2027-07",
-        "cve_count": 13740
+        "cve_count": 15827
       },
       {
         "date": "2027-08",
-        "cve_count": 13978
+        "cve_count": 16104
       },
       {
         "date": "2027-09",
-        "cve_count": 13663
+        "cve_count": 15724
       },
       {
         "date": "2027-10",
-        "cve_count": 13661
+        "cve_count": 15760
       },
       {
         "date": "2027-11",
-        "cve_count": 13056
+        "cve_count": 16744
       },
       {
         "date": "2027-12",
-        "cve_count": 16005
+        "cve_count": 18860
       }
     ],
     "ExponentialSmoothing": [
       {
-        "date": "2026-11",
-        "cve_count": 15643
-      },
-      {
         "date": "2026-12",
-        "cve_count": 16266
+        "cve_count": 17574
       },
       {
         "date": "2027-01",
-        "cve_count": 14852
+        "cve_count": 16575
       },
       {
         "date": "2027-02",
-        "cve_count": 14144
+        "cve_count": 15785
       },
       {
         "date": "2027-03",
-        "cve_count": 16266
+        "cve_count": 18153
       },
       {
         "date": "2027-04",
-        "cve_count": 15559
+        "cve_count": 17364
       },
       {
         "date": "2027-05",
-        "cve_count": 14852
+        "cve_count": 16575
       },
       {
         "date": "2027-06",
-        "cve_count": 15559
+        "cve_count": 17364
       },
       {
         "date": "2027-07",
-        "cve_count": 15559
+        "cve_count": 17364
       },
       {
         "date": "2027-08",
-        "cve_count": 15559
+        "cve_count": 17364
       },
       {
         "date": "2027-09",
-        "cve_count": 15559
+        "cve_count": 17364
       },
       {
         "date": "2027-10",
-        "cve_count": 14852
+        "cve_count": 16575
       },
       {
         "date": "2027-11",
-        "cve_count": 15559
+        "cve_count": 17364
       },
       {
         "date": "2027-12",
-        "cve_count": 16266
+        "cve_count": 18153
       }
     ],
     "TBATS": [
       {
-        "date": "2026-11",
-        "cve_count": 15643
-      },
-      {
         "date": "2026-12",
-        "cve_count": 17006
+        "cve_count": 19198
       },
       {
         "date": "2027-01",
-        "cve_count": 16614
+        "cve_count": 19966
       },
       {
         "date": "2027-02",
-        "cve_count": 16917
+        "cve_count": 20936
       },
       {
         "date": "2027-03",
-        "cve_count": 20776
+        "cve_count": 26467
       },
       {
         "date": "2027-04",
-        "cve_count": 21195
+        "cve_count": 27756
       },
       {
         "date": "2027-05",
-        "cve_count": 21549
+        "cve_count": 28947
       },
       {
         "date": "2027-06",
-        "cve_count": 24017
+        "cve_count": 33005
       },
       {
         "date": "2027-07",
-        "cve_count": 25525
+        "cve_count": 35793
       },
       {
         "date": "2027-08",
-        "cve_count": 27110
+        "cve_count": 38704
       },
       {
         "date": "2027-09",
-        "cve_count": 28780
+        "cve_count": 41773
       },
       {
         "date": "2027-10",
-        "cve_count": 29156
+        "cve_count": 42999
       },
       {
         "date": "2027-11",
-        "cve_count": 32411
+        "cve_count": 48573
       },
       {
         "date": "2027-12",
-        "cve_count": 35944
+        "cve_count": 54772
       }
     ],
     "XGBoost": [
       {
-        "date": "2026-11",
-        "cve_count": 15643
-      },
-      {
         "date": "2026-12",
-        "cve_count": 15111
+        "cve_count": 16207
       },
       {
         "date": "2027-01",
-        "cve_count": 12987
+        "cve_count": 14978
       },
       {
         "date": "2027-02",
-        "cve_count": 12667
+        "cve_count": 14352
       },
       {
         "date": "2027-03",
-        "cve_count": 14799
+        "cve_count": 15470
       },
       {
         "date": "2027-04",
-        "cve_count": 13773
+        "cve_count": 15920
       },
       {
         "date": "2027-05",
-        "cve_count": 13241
+        "cve_count": 15324
       },
       {
         "date": "2027-06",
-        "cve_count": 13852
+        "cve_count": 15848
       },
       {
         "date": "2027-07",
-        "cve_count": 13772
+        "cve_count": 15897
       },
       {
         "date": "2027-08",
-        "cve_count": 12832
+        "cve_count": 14546
       },
       {
         "date": "2027-09",
-        "cve_count": 12459
+        "cve_count": 14351
       },
       {
         "date": "2027-10",
-        "cve_count": 12821
+        "cve_count": 14369
       },
       {
         "date": "2027-11",
-        "cve_count": 13736
+        "cve_count": 15940
       },
       {
         "date": "2027-12",
-        "cve_count": 14360
+        "cve_count": 16658
       }
     ],
     "LightGBM": [
       {
-        "date": "2026-11",
-        "cve_count": 15643
-      },
-      {
         "date": "2026-12",
-        "cve_count": 7666
+        "cve_count": 7470
       },
       {
         "date": "2027-01",
-        "cve_count": 7000
+        "cve_count": 7850
       },
       {
         "date": "2027-02",
-        "cve_count": 6666
+        "cve_count": 7477
       },
       {
         "date": "2027-03",
-        "cve_count": 7666
+        "cve_count": 8363
       },
       {
         "date": "2027-04",
-        "cve_count": 7333
+        "cve_count": 8220
       },
       {
         "date": "2027-05",
-        "cve_count": 7000
+        "cve_count": 7846
       },
       {
         "date": "2027-06",
-        "cve_count": 7333
+        "cve_count": 8220
       },
       {
         "date": "2027-07",
-        "cve_count": 7333
+        "cve_count": 8220
       },
       {
         "date": "2027-08",
-        "cve_count": 7333
+        "cve_count": 8220
       },
       {
         "date": "2027-09",
-        "cve_count": 7333
+        "cve_count": 8220
       },
       {
         "date": "2027-10",
-        "cve_count": 7000
+        "cve_count": 7846
       },
       {
         "date": "2027-11",
-        "cve_count": 7333
+        "cve_count": 8220
       },
       {
         "date": "2027-12",
-        "cve_count": 7666
+        "cve_count": 8593
       }
     ],
     "CatBoost": [
       {
-        "date": "2026-11",
-        "cve_count": 15643
-      },
-      {
         "date": "2026-12",
-        "cve_count": 15676
+        "cve_count": 16259
       },
       {
         "date": "2027-01",
-        "cve_count": 14464
+        "cve_count": 13932
       },
       {
         "date": "2027-02",
-        "cve_count": 13880
+        "cve_count": 12956
       },
       {
         "date": "2027-03",
-        "cve_count": 15715
+        "cve_count": 15402
       },
       {
         "date": "2027-04",
-        "cve_count": 15931
+        "cve_count": 16071
       },
       {
         "date": "2027-05",
-        "cve_count": 15124
+        "cve_count": 15919
       },
       {
         "date": "2027-06",
-        "cve_count": 14629
+        "cve_count": 15158
       },
       {
         "date": "2027-07",
-        "cve_count": 15449
+        "cve_count": 16097
       },
       {
         "date": "2027-08",
-        "cve_count": 15211
+        "cve_count": 15724
       },
       {
         "date": "2027-09",
-        "cve_count": 15277
+        "cve_count": 16236
       },
       {
         "date": "2027-10",
-        "cve_count": 14582
+        "cve_count": 15295
       },
       {
         "date": "2027-11",
-        "cve_count": 15064
+        "cve_count": 15663
       },
       {
         "date": "2027-12",
-        "cve_count": 15967
+        "cve_count": 16979
       }
     ],
     "RandomForest": [
       {
-        "date": "2026-11",
-        "cve_count": 15643
-      },
-      {
         "date": "2026-12",
-        "cve_count": 10926
+        "cve_count": 11997
       },
       {
         "date": "2027-01",
-        "cve_count": 10504
+        "cve_count": 11548
       },
       {
         "date": "2027-02",
-        "cve_count": 10046
+        "cve_count": 11104
       },
       {
         "date": "2027-03",
-        "cve_count": 11855
+        "cve_count": 13263
       },
       {
         "date": "2027-04",
-        "cve_count": 11526
+        "cve_count": 12989
       },
       {
         "date": "2027-05",
-        "cve_count": 11113
+        "cve_count": 12512
       },
       {
         "date": "2027-06",
-        "cve_count": 11634
+        "cve_count": 13159
       },
       {
         "date": "2027-07",
-        "cve_count": 11659
+        "cve_count": 13240
       },
       {
         "date": "2027-08",
-        "cve_count": 11581
+        "cve_count": 13222
       },
       {
         "date": "2027-09",
-        "cve_count": 11691
+        "cve_count": 13231
       },
       {
         "date": "2027-10",
-        "cve_count": 11163
+        "cve_count": 12638
       },
       {
         "date": "2027-11",
-        "cve_count": 11695
+        "cve_count": 13260
       },
       {
         "date": "2027-12",
-        "cve_count": 12226
+        "cve_count": 13919
       }
     ],
     "LinearRegression": [
       {
-        "date": "2026-11",
-        "cve_count": 15643
-      },
-      {
         "date": "2026-12",
-        "cve_count": 14866
+        "cve_count": 15722
       },
       {
         "date": "2027-01",
-        "cve_count": 13289
+        "cve_count": 14836
       },
       {
         "date": "2027-02",
-        "cve_count": 10623
+        "cve_count": 12018
       },
       {
         "date": "2027-03",
-        "cve_count": 11046
+        "cve_count": 12390
       },
       {
         "date": "2027-04",
-        "cve_count": 9480
+        "cve_count": 10567
       },
       {
         "date": "2027-05",
-        "cve_count": 8642
+        "cve_count": 9507
       },
       {
         "date": "2027-06",
-        "cve_count": 8644
+        "cve_count": 9338
       },
       {
         "date": "2027-07",
-        "cve_count": 8575
+        "cve_count": 9105
       },
       {
         "date": "2027-08",
-        "cve_count": 8235
+        "cve_count": 8358
       },
       {
         "date": "2027-09",
-        "cve_count": 9276
+        "cve_count": 9318
       },
       {
         "date": "2027-10",
-        "cve_count": 8868
+        "cve_count": 8678
       },
       {
         "date": "2027-11",
-        "cve_count": 10087
+        "cve_count": 9627
       },
       {
         "date": "2027-12",
-        "cve_count": 12981
+        "cve_count": 12301
       }
     ],
     "AutoARIMA": [
       {
-        "date": "2026-11",
-        "cve_count": 15643
-      },
-      {
         "date": "2026-12",
-        "cve_count": 16157
+        "cve_count": 17247
       },
       {
         "date": "2027-01",
-        "cve_count": 15060
+        "cve_count": 16623
       },
       {
         "date": "2027-02",
-        "cve_count": 14637
+        "cve_count": 16175
       },
       {
         "date": "2027-03",
-        "cve_count": 17170
+        "cve_count": 18996
       },
       {
         "date": "2027-04",
-        "cve_count": 16747
+        "cve_count": 18549
       },
       {
         "date": "2027-05",
-        "cve_count": 16294
+        "cve_count": 18068
       },
       {
         "date": "2027-06",
-        "cve_count": 17392
+        "cve_count": 19307
       },
       {
         "date": "2027-07",
-        "cve_count": 17714
+        "cve_count": 19685
       },
       {
         "date": "2027-08",
-        "cve_count": 18035
+        "cve_count": 20063
       },
       {
         "date": "2027-09",
-        "cve_count": 18355
+        "cve_count": 20441
       },
       {
         "date": "2027-10",
-        "cve_count": 17826
+        "cve_count": 19871
       },
       {
         "date": "2027-11",
-        "cve_count": 18993
+        "cve_count": 21193
       },
       {
         "date": "2027-12",
-        "cve_count": 20188
+        "cve_count": 22549
       }
     ],
     "Theta": [
       {
-        "date": "2026-11",
-        "cve_count": 15643
-      },
-      {
         "date": "2026-12",
-        "cve_count": 16091
+        "cve_count": 17220
       },
       {
         "date": "2027-01",
-        "cve_count": 14830
+        "cve_count": 16398
       },
       {
         "date": "2027-02",
-        "cve_count": 14255
+        "cve_count": 15770
       },
       {
         "date": "2027-03",
-        "cve_count": 16541
+        "cve_count": 18309
       },
       {
         "date": "2027-04",
-        "cve_count": 15963
+        "cve_count": 17677
       },
       {
         "date": "2027-05",
-        "cve_count": 15370
+        "cve_count": 17028
       },
       {
         "date": "2027-06",
-        "cve_count": 16239
+        "cve_count": 17999
       },
       {
         "date": "2027-07",
-        "cve_count": 16374
+        "cve_count": 18158
       },
       {
         "date": "2027-08",
-        "cve_count": 16509
+        "cve_count": 18315
       },
       {
         "date": "2027-09",
-        "cve_count": 16641
+        "cve_count": 18470
       },
       {
         "date": "2027-10",
-        "cve_count": 16009
+        "cve_count": 17776
       },
       {
         "date": "2027-11",
-        "cve_count": 16901
+        "cve_count": 18774
       },
       {
         "date": "2027-12",
-        "cve_count": 17803
+        "cve_count": 19784
       }
     ],
     "FourTheta": [
       {
-        "date": "2026-11",
-        "cve_count": 15643
-      },
-      {
         "date": "2026-12",
-        "cve_count": 15743
+        "cve_count": 16962
       },
       {
         "date": "2027-01",
-        "cve_count": 14510
+        "cve_count": 16150
       },
       {
         "date": "2027-02",
-        "cve_count": 13946
+        "cve_count": 15531
       },
       {
         "date": "2027-03",
-        "cve_count": 16184
+        "cve_count": 18031
       },
       {
         "date": "2027-04",
-        "cve_count": 15618
+        "cve_count": 17409
       },
       {
         "date": "2027-05",
-        "cve_count": 15037
+        "cve_count": 16770
       },
       {
         "date": "2027-06",
-        "cve_count": 15888
+        "cve_count": 17727
       },
       {
         "date": "2027-07",
-        "cve_count": 16020
+        "cve_count": 17883
       },
       {
         "date": "2027-08",
-        "cve_count": 16152
+        "cve_count": 18037
       },
       {
         "date": "2027-09",
-        "cve_count": 16281
+        "cve_count": 18190
       },
       {
         "date": "2027-10",
-        "cve_count": 15663
+        "cve_count": 17507
       },
       {
         "date": "2027-11",
-        "cve_count": 16536
+        "cve_count": 18490
       },
       {
         "date": "2027-12",
-        "cve_count": 17418
+        "cve_count": 19484
       }
     ],
     "KalmanFilter": [
       {
-        "date": "2026-11",
-        "cve_count": 15643
-      },
-      {
         "date": "2026-12",
-        "cve_count": 16116
+        "cve_count": 17731
       },
       {
         "date": "2027-01",
-        "cve_count": 14471
+        "cve_count": 16915
       },
       {
         "date": "2027-02",
-        "cve_count": 13147
+        "cve_count": 16156
       },
       {
         "date": "2027-03",
-        "cve_count": 15046
+        "cve_count": 18360
       },
       {
         "date": "2027-04",
-        "cve_count": 14479
+        "cve_count": 17806
       },
       {
         "date": "2027-05",
-        "cve_count": 13686
+        "cve_count": 17133
       },
       {
         "date": "2027-06",
-        "cve_count": 14514
+        "cve_count": 18094
       },
       {
         "date": "2027-07",
-        "cve_count": 14657
+        "cve_count": 18371
       },
       {
         "date": "2027-08",
-        "cve_count": 14821
+        "cve_count": 18645
       },
       {
         "date": "2027-09",
-        "cve_count": 15032
+        "cve_count": 18924
       },
       {
         "date": "2027-10",
-        "cve_count": 14596
+        "cve_count": 18398
       },
       {
         "date": "2027-11",
-        "cve_count": 15521
+        "cve_count": 19617
       },
       {
         "date": "2027-12",
-        "cve_count": 16527
+        "cve_count": 20895
       }
     ],
     "Croston": [
       {
-        "date": "2026-11",
-        "cve_count": 15643
-      },
-      {
         "date": "2026-12",
-        "cve_count": 12408
+        "cve_count": 13684
       },
       {
         "date": "2027-01",
-        "cve_count": 11329
+        "cve_count": 12862
       },
       {
         "date": "2027-02",
-        "cve_count": 10790
+        "cve_count": 12249
       },
       {
         "date": "2027-03",
-        "cve_count": 12408
+        "cve_count": 14086
       },
       {
         "date": "2027-04",
-        "cve_count": 11869
+        "cve_count": 13474
       },
       {
         "date": "2027-05",
-        "cve_count": 11329
+        "cve_count": 12862
       },
       {
         "date": "2027-06",
-        "cve_count": 11869
+        "cve_count": 13474
       },
       {
         "date": "2027-07",
-        "cve_count": 11869
+        "cve_count": 13474
       },
       {
         "date": "2027-08",
-        "cve_count": 11869
+        "cve_count": 13474
       },
       {
         "date": "2027-09",
-        "cve_count": 11869
+        "cve_count": 13474
       },
       {
         "date": "2027-10",
-        "cve_count": 11329
+        "cve_count": 12862
       },
       {
         "date": "2027-11",
-        "cve_count": 11869
+        "cve_count": 13474
       },
       {
         "date": "2027-12",
-        "cve_count": 12408
+        "cve_count": 14086
       }
     ],
     "NaiveSeasonal": [
       {
-        "date": "2026-11",
-        "cve_count": 15643
-      },
-      {
         "date": "2026-12",
-        "cve_count": 5574
+        "cve_count": 5596
       },
       {
         "date": "2027-01",
-        "cve_count": 4216
+        "cve_count": 4243
       },
       {
         "date": "2027-02",
-        "cve_count": 4679
+        "cve_count": 4723
       },
       {
         "date": "2027-03",
-        "cve_count": 6479
+        "cve_count": 6565
       },
       {
         "date": "2027-04",
-        "cve_count": 5823
+        "cve_count": 5893
       },
       {
         "date": "2027-05",
-        "cve_count": 6744
+        "cve_count": 6852
       },
       {
         "date": "2027-06",
-        "cve_count": 7629
+        "cve_count": 7763
       },
       {
         "date": "2027-07",
-        "cve_count": 8724
+        "cve_count": 8902
       },
       {
         "date": "2027-08",
-        "cve_count": 11320
+        "cve_count": 11612
       },
       {
         "date": "2027-09",
-        "cve_count": 12771
+        "cve_count": 13133
       },
       {
         "date": "2027-10",
-        "cve_count": 13531
+        "cve_count": 13944
       },
       {
         "date": "2027-11",
-        "cve_count": 4030
+        "cve_count": 15286
       },
       {
         "date": "2027-12",
-        "cve_count": 5952
+        "cve_count": 6183
       }
     ],
     "NaiveMean": [
       {
-        "date": "2026-11",
-        "cve_count": 15643
-      },
-      {
         "date": "2026-12",
-        "cve_count": 2408
+        "cve_count": 2556
       },
       {
         "date": "2027-01",
-        "cve_count": 2198
+        "cve_count": 2239
       },
       {
         "date": "2027-02",
-        "cve_count": 2094
+        "cve_count": 2133
       },
       {
         "date": "2027-03",
-        "cve_count": 2408
+        "cve_count": 2453
       },
       {
         "date": "2027-04",
-        "cve_count": 2303
+        "cve_count": 2346
       },
       {
         "date": "2027-05",
-        "cve_count": 2198
+        "cve_count": 2239
       },
       {
         "date": "2027-06",
-        "cve_count": 2303
+        "cve_count": 2346
       },
       {
         "date": "2027-07",
-        "cve_count": 2303
+        "cve_count": 2346
       },
       {
         "date": "2027-08",
-        "cve_count": 2303
+        "cve_count": 2346
       },
       {
         "date": "2027-09",
-        "cve_count": 2303
+        "cve_count": 2346
       },
       {
         "date": "2027-10",
-        "cve_count": 2198
+        "cve_count": 2239
       },
       {
         "date": "2027-11",
-        "cve_count": 2303
+        "cve_count": 2346
       },
       {
         "date": "2027-12",
-        "cve_count": 2408
+        "cve_count": 2453
       }
     ],
     "Ensemble": [
       {
-        "date": "2026-11",
-        "cve_count": 15643
-      },
-      {
         "date": "2026-12",
-        "cve_count": 15936
+        "cve_count": 15722
       },
       {
         "date": "2027-01",
-        "cve_count": 14952
+        "cve_count": 14836
       },
       {
         "date": "2027-02",
-        "cve_count": 13770
+        "cve_count": 12018
       },
       {
         "date": "2027-03",
-        "cve_count": 15911
+        "cve_count": 12390
       },
       {
         "date": "2027-04",
-        "cve_count": 15337
+        "cve_count": 10567
       },
       {
         "date": "2027-05",
-        "cve_count": 15096
+        "cve_count": 9507
       },
       {
         "date": "2027-06",
-        "cve_count": 16331
+        "cve_count": 9338
       },
       {
         "date": "2027-07",
-        "cve_count": 17050
+        "cve_count": 9105
       },
       {
         "date": "2027-08",
-        "cve_count": 17672
+        "cve_count": 8358
       },
       {
         "date": "2027-09",
-        "cve_count": 19028
+        "cve_count": 9318
       },
       {
         "date": "2027-10",
-        "cve_count": 19012
+        "cve_count": 8678
       },
       {
         "date": "2027-11",
-        "cve_count": 21249
+        "cve_count": 9627
       },
       {
         "date": "2027-12",
-        "cve_count": 24462
+        "cve_count": 12301
       }
     ]
   },
   "summary": {
     "data_period": {
       "start": "2017-01-31",
-      "end": "2026-11-30"
+      "end": "2026-12-31"
     },
     "forecast_period": {
-      "start": "2026-11-01",
+      "start": "2026-12-01",
       "end": "2027-12-31"
     },
-    "total_historical_cves": 334405,
+    "total_historical_cves": 336215,
     "models_evaluated": 0,
-    "data_points": 119,
-    "cumulative_cves_2026": 105485,
+    "data_points": 120,
+    "cumulative_cves_2026": 107295,
     "previous_year_total": 48150
   },
   "forecast_vs_published": {
@@ -4711,99 +4549,19 @@
           "ERROR": -9899,
           "PERCENT_ERROR": -58.06,
           "PERFORMANCE": "Poor"
-        }
-      ],
-      "summary_stats": {
-        "mean_absolute_error": 3699.4,
-        "mean_absolute_percentage_error": 34.19
-      }
-    },
-    "TBATS": {
-      "table_data": [
-        {
-          "MONTH": "2026-01",
-          "PUBLISHED": 4302,
-          "FORECAST": 4470,
-          "ERROR": 168,
-          "PERCENT_ERROR": 3.91,
-          "PERFORMANCE": "Excellent"
         },
         {
-          "MONTH": "2026-02",
-          "PUBLISHED": 4616,
-          "FORECAST": 4223,
-          "ERROR": -393,
-          "PERCENT_ERROR": -8.51,
-          "PERFORMANCE": "Good"
-        },
-        {
-          "MONTH": "2026-03",
-          "PUBLISHED": 6236,
-          "FORECAST": 4809,
-          "ERROR": -1427,
-          "PERCENT_ERROR": -22.88,
-          "PERFORMANCE": "Poor"
-        },
-        {
-          "MONTH": "2026-04",
-          "PUBLISHED": 5813,
-          "FORECAST": 4937,
-          "ERROR": -876,
-          "PERCENT_ERROR": -15.07,
-          "PERFORMANCE": "Fair"
-        },
-        {
-          "MONTH": "2026-05",
-          "PUBLISHED": 6933,
-          "FORECAST": 4788,
-          "ERROR": -2145,
-          "PERCENT_ERROR": -30.94,
-          "PERFORMANCE": "Poor"
-        },
-        {
-          "MONTH": "2026-06",
-          "PUBLISHED": 7949,
-          "FORECAST": 5045,
-          "ERROR": -2904,
-          "PERCENT_ERROR": -36.53,
-          "PERFORMANCE": "Poor"
-        },
-        {
-          "MONTH": "2026-07",
-          "PUBLISHED": 9760,
-          "FORECAST": 5268,
-          "ERROR": -4492,
-          "PERCENT_ERROR": -46.02,
-          "PERFORMANCE": "Poor"
-        },
-        {
-          "MONTH": "2026-08",
-          "PUBLISHED": 12257,
-          "FORECAST": 4794,
-          "ERROR": -7463,
-          "PERCENT_ERROR": -60.89,
-          "PERFORMANCE": "Poor"
-        },
-        {
-          "MONTH": "2026-09",
-          "PUBLISHED": 14927,
-          "FORECAST": 5018,
-          "ERROR": -9909,
-          "PERCENT_ERROR": -66.38,
-          "PERFORMANCE": "Poor"
-        },
-        {
-          "MONTH": "2026-10",
-          "PUBLISHED": 17049,
-          "FORECAST": 5048,
-          "ERROR": -12001,
-          "PERCENT_ERROR": -70.39,
+          "MONTH": "2026-11",
+          "PUBLISHED": 17243,
+          "FORECAST": 6997,
+          "ERROR": -10246,
+          "PERCENT_ERROR": -59.42,
           "PERFORMANCE": "Poor"
         }
       ],
       "summary_stats": {
-        "mean_absolute_error": 4177.8,
-        "mean_absolute_percentage_error": 36.15
+        "mean_absolute_error": 4294.55,
+        "mean_absolute_percentage_error": 36.48
       }
     },
     "NaiveDrift": {
@@ -4887,11 +4645,115 @@
           "ERROR": -11057,
           "PERCENT_ERROR": -64.85,
           "PERFORMANCE": "Poor"
+        },
+        {
+          "MONTH": "2026-11",
+          "PUBLISHED": 17243,
+          "FORECAST": 5788,
+          "ERROR": -11455,
+          "PERCENT_ERROR": -66.43,
+          "PERFORMANCE": "Poor"
         }
       ],
       "summary_stats": {
-        "mean_absolute_error": 3660.0,
-        "mean_absolute_percentage_error": 31.54
+        "mean_absolute_error": 4368.64,
+        "mean_absolute_percentage_error": 34.71
+      }
+    },
+    "TBATS": {
+      "table_data": [
+        {
+          "MONTH": "2026-01",
+          "PUBLISHED": 4302,
+          "FORECAST": 4470,
+          "ERROR": 168,
+          "PERCENT_ERROR": 3.91,
+          "PERFORMANCE": "Excellent"
+        },
+        {
+          "MONTH": "2026-02",
+          "PUBLISHED": 4616,
+          "FORECAST": 4223,
+          "ERROR": -393,
+          "PERCENT_ERROR": -8.51,
+          "PERFORMANCE": "Good"
+        },
+        {
+          "MONTH": "2026-03",
+          "PUBLISHED": 6236,
+          "FORECAST": 4809,
+          "ERROR": -1427,
+          "PERCENT_ERROR": -22.88,
+          "PERFORMANCE": "Poor"
+        },
+        {
+          "MONTH": "2026-04",
+          "PUBLISHED": 5813,
+          "FORECAST": 4937,
+          "ERROR": -876,
+          "PERCENT_ERROR": -15.07,
+          "PERFORMANCE": "Fair"
+        },
+        {
+          "MONTH": "2026-05",
+          "PUBLISHED": 6933,
+          "FORECAST": 4788,
+          "ERROR": -2145,
+          "PERCENT_ERROR": -30.94,
+          "PERFORMANCE": "Poor"
+        },
+        {
+          "MONTH": "2026-06",
+          "PUBLISHED": 7949,
+          "FORECAST": 5045,
+          "ERROR": -2904,
+          "PERCENT_ERROR": -36.53,
+          "PERFORMANCE": "Poor"
+        },
+        {
+          "MONTH": "2026-07",
+          "PUBLISHED": 9760,
+          "FORECAST": 5268,
+          "ERROR": -4492,
+          "PERCENT_ERROR": -46.02,
+          "PERFORMANCE": "Poor"
+        },
+        {
+          "MONTH": "2026-08",
+          "PUBLISHED": 12257,
+          "FORECAST": 4794,
+          "ERROR": -7463,
+          "PERCENT_ERROR": -60.89,
+          "PERFORMANCE": "Poor"
+        },
+        {
+          "MONTH": "2026-09",
+          "PUBLISHED": 14927,
+          "FORECAST": 5018,
+          "ERROR": -9909,
+          "PERCENT_ERROR": -66.38,
+          "PERFORMANCE": "Poor"
+        },
+        {
+          "MONTH": "2026-10",
+          "PUBLISHED": 17049,
+          "FORECAST": 5048,
+          "ERROR": -12001,
+          "PERCENT_ERROR": -70.39,
+          "PERFORMANCE": "Poor"
+        },
+        {
+          "MONTH": "2026-11",
+          "PUBLISHED": 17243,
+          "FORECAST": 4890,
+          "ERROR": -12353,
+          "PERCENT_ERROR": -71.64,
+          "PERFORMANCE": "Poor"
+        }
+      ],
+      "summary_stats": {
+        "mean_absolute_error": 4921.0,
+        "mean_absolute_percentage_error": 39.38
       }
     },
     "Prophet": {
@@ -4975,11 +4837,19 @@
           "ERROR": -11846,
           "PERCENT_ERROR": -69.48,
           "PERFORMANCE": "Poor"
+        },
+        {
+          "MONTH": "2026-11",
+          "PUBLISHED": 17243,
+          "FORECAST": 4695,
+          "ERROR": -12548,
+          "PERCENT_ERROR": -72.77,
+          "PERFORMANCE": "Poor"
         }
       ],
       "summary_stats": {
-        "mean_absolute_error": 4101.5,
-        "mean_absolute_percentage_error": 35.23
+        "mean_absolute_error": 4869.36,
+        "mean_absolute_percentage_error": 38.65
       }
     },
     "KalmanFilter": {
@@ -5063,49 +4933,56 @@
           "ERROR": -12170,
           "PERCENT_ERROR": -71.38,
           "PERFORMANCE": "Poor"
+        },
+        {
+          "MONTH": "2026-11",
+          "PUBLISHED": 17243,
+          "FORECAST": 4668,
+          "ERROR": -12575,
+          "PERCENT_ERROR": -72.93,
+          "PERFORMANCE": "Poor"
         }
       ],
       "summary_stats": {
-        "mean_absolute_error": 4449.3,
-        "mean_absolute_percentage_error": 39.74
+        "mean_absolute_error": 5188.0,
+        "mean_absolute_percentage_error": 42.76
       }
     }
   },
   "data_vintages": {
-    "n_vintages": 62,
+    "n_vintages": 63,
     "first_observed": "2026-09-17T15:51:38.205177+00:00",
     "revision_factors": {
       "ready": true,
-      "months_observed": 8,
-      "n_vintages": 62,
+      "months_observed": 9,
+      "n_vintages": 63,
       "days_30_plus": {
         "factor": 0.9999,
         "n": 4
       },
       "days_0_7": {
-        "factor": 49.347,
-        "n": 3
+        "factor": 28.0722,
+        "n": 4
       }
     }
   },
   "methodology": {
     "ranking_metric": "MASE",
-    "naive_threshold": 4.943,
+    "naive_threshold": 5.63,
     "ensemble_members": [
-      "LinearRegression",
-      "TBATS"
+      "LinearRegression"
     ],
     "interval_coverage": {
       "80": {
         "nominal": 0.8,
-        "empirical": 0.8,
-        "n": 490,
+        "empirical": 0.7863,
+        "n": 234,
         "calibrated": true
       },
       "95": {
         "nominal": 0.95,
-        "empirical": 0.9367,
-        "n": 490,
+        "empirical": 0.9188,
+        "n": 234,
         "calibrated": true
       }
     },
