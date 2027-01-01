@@ -4,8 +4,7 @@
     "complete_periods": 120,
     "models_backtested": 16,
     "ensemble_members": [
-      "LinearRegression",
-      "TBATS"
+      "LinearRegression"
     ],
     "interval_coverage": {
       "80": {
@@ -22,26 +21,29 @@
       }
     },
     "models_forecast": 16,
+    "runaway_members": [
+      "TBATS"
+    ],
     "output_path": "web/data.json"
   },
   "cna": {
     "cnas_loaded": 165,
-    "cnas_rescored": 1,
-    "cnas_from_cache": 157,
+    "cnas_rescored": 11,
+    "cnas_from_cache": 147,
     "cnas_awaiting_scoring": 0,
     "cnas_with_intervals": 149,
     "interval_coverage": {
       "80": {
         "nominal": 0.8,
-        "empirical": 0.8076,
-        "n": 24985,
+        "empirical": 0.807,
+        "n": 25064,
         "n_cnas": 149,
         "calibrated": true
       },
       "95": {
         "nominal": 0.95,
-        "empirical": 0.9537,
-        "n": 24985,
+        "empirical": 0.9534,
+        "n": 25064,
         "n_cnas": 149,
         "calibrated": true
       }
