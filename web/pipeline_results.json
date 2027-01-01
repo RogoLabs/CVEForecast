@@ -1,22 +1,23 @@
 {
   "cve": {
-    "data_periods": 120,
-    "complete_periods": 119,
+    "data_periods": 121,
+    "complete_periods": 120,
     "models_backtested": 16,
     "ensemble_members": [
-      "LinearRegression"
+      "LinearRegression",
+      "TBATS"
     ],
     "interval_coverage": {
       "80": {
         "nominal": 0.8,
-        "empirical": 0.7863,
-        "n": 234,
+        "empirical": 0.8233,
+        "n": 600,
         "calibrated": true
       },
       "95": {
         "nominal": 0.95,
-        "empirical": 0.9188,
-        "n": 234,
+        "empirical": 0.9433,
+        "n": 600,
         "calibrated": true
       }
     },
@@ -25,8 +26,8 @@
   },
   "cna": {
     "cnas_loaded": 165,
-    "cnas_rescored": 0,
-    "cnas_from_cache": 158,
+    "cnas_rescored": 1,
+    "cnas_from_cache": 157,
     "cnas_awaiting_scoring": 0,
     "cnas_with_intervals": 149,
     "interval_coverage": {
@@ -45,7 +46,7 @@
         "calibrated": true
       }
     },
-    "forecasts_generated": 158,
+    "forecasts_generated": 156,
     "output_path": "web/cna_data.json"
   }
 }
