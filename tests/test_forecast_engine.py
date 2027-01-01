@@ -426,6 +426,33 @@ class TestCumulativeBand:
         assert chart['lower'][-1]['cumulative_total'] == projection.lower_80
         assert chart['upper'][-1]['cumulative_total'] == projection.upper_80
 
+    def test_in_january_an_accumulated_band_starts_after_the_published_days(self):
+        """
+        The CNA chart on 2027-01-01, where no span was measured: the step from the
+        Jan 1 marker to "now" was banded with the whole month's interval, so
+        mitre's 7 published CVEs were drawn inside [194, 443].
+        """
+        from forecast_constraints import build_cumulative_band
+
+        now = '2027-01-01T15:27:11Z'
+        timeline = [
+            {'date': '2027-01-01T00:00:00Z', 'cumulative_total': 0},
+            {'date': now, 'cumulative_total': 7},
+            {'date': '2027-02-01T00:00:00Z', 'cumulative_total': 273},
+            {'date': '2027-03-01T00:00:00Z', 'cumulative_total': 548},
+        ]
+        steps = {
+            '2027-01': {'lower_80': 194, 'upper_80': 443},
+            '2027-02': {'lower_80': 200, 'upper_80': 470},
+        }
+        result = build_cumulative_band(timeline, steps, {}, observed_until=now)
+        lower = {e['date']: e['cumulative_total'] for e in result['lower']}
+        upper = {e['date']: e['cumulative_total'] for e in result['upper']}
+
+        assert lower[now] == upper[now] == 7
+        for entry in timeline:
+            assert lower[entry['date']] <= entry['cumulative_total'] <= upper[entry['date']]
+
     def test_an_unmeasured_marker_falls_back_to_a_correct_accumulation(self):
         """
         A year measured early and unmeasured at its close must not end on a
