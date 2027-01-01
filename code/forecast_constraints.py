@@ -189,6 +189,7 @@ def build_cumulative_band(
     timeline: List[Dict[str, Any]],
     step_intervals: Dict[str, Dict[str, float]],
     measured_bands: Optional[Dict[str, Any]] = None,
+    observed_until: Optional[str] = None,
 ) -> Dict[str, List[Dict[str, Any]]]:
     """
     Cumulative 80% bounds aligned to the ensemble timeline.
@@ -216,6 +217,12 @@ def build_cumulative_band(
             where no measured span is available
         measured_bands: ``{'YYYY-MM': IntervalBands}`` on the year-to-date
             total at that month, from ``cumulative_windows``
+        observed_until: ISO timestamp of the anchor. Points at or before it
+            are published counts and carry no band. Without it the anchor was
+            banded whenever its year-start marker fell in a measured month,
+            which is every run in January: on 2027-01-01 the 57 CVEs already
+            out were scaled by the year's factors, and the chart's 2027 band
+            missed the headline's by 6 and 42.
 
     Returns:
         ``{'lower': [{date, cumulative_total}], 'upper': [...]}``
@@ -235,7 +242,8 @@ def build_cumulative_band(
     forecast_base: Optional[float] = None
 
     for entry in timeline:
-        if previous is None or entry['cumulative_total'] == 0:
+        observed = observed_until is not None and entry['date'] <= observed_until
+        if previous is None or entry['cumulative_total'] == 0 or observed:
             # Start of the path, or a year reset: no accumulated uncertainty
             # yet, and nothing forecast for this year so far.
             lower_offset = upper_offset = 0.0

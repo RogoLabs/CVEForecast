@@ -13,6 +13,7 @@ from core.intervals import (
     MIN_RESIDUALS_PER_HORIZON,
     IntervalBands,
     apply_intervals,
+    bracket_point,
     build_intervals,
     build_shared_shape,
     robust_scale,
@@ -48,6 +49,29 @@ class TestBuildIntervals:
         mixed[3] = [0.05, -0.05]
         bands = build_intervals(mixed)
         assert bands.factors[3]['80'] == bands.factors[2]['80']
+
+
+class TestBracketPoint:
+    def test_a_band_entirely_above_the_point_is_widened_to_reach_it(self):
+        """2027-01-01: the 2028 running totals measured [1.07x, 2.9x]-style bands
+        that excluded their own forecast, and the chart failed validation."""
+        bands = IntervalBands()
+        bands.factors = {1: {'80': (1.07, 2.9), '95': (1.01, 3.4)}}
+        bracket_point(bands)
+        assert bands.factors[1]['80'] == (1.0, 2.9)
+        assert bands.factors[1]['95'] == (1.0, 3.4)
+
+    def test_a_band_that_already_brackets_the_point_is_unchanged(self):
+        bands = IntervalBands()
+        bands.factors = {1: {'80': (0.89, 1.74)}}
+        bracket_point(bands)
+        assert bands.factors[1]['80'] == (0.89, 1.74)
+
+    def test_a_band_below_the_point_is_widened_up_to_it(self):
+        bands = IntervalBands()
+        bands.factors = {1: {'80': (0.5, 0.9)}}
+        bracket_point(bands)
+        assert bands.factors[1]['80'] == (0.5, 1.0)
 
 
 class TestForHorizon:
