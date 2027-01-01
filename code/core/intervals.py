@@ -190,6 +190,35 @@ def build_intervals(
     return bands
 
 
+def bracket_point(bands: IntervalBands) -> IntervalBands:
+    """
+    Widen each band just enough to contain the forecast it is drawn around.
+
+    A band measured on one span's total is built from a single horizon, so
+    ``_widen_monotonically`` never reaches back to h=1 the way it does for the
+    monthly bands, and nothing keeps its factors either side of 1.0. On
+    2027-01-01 the horizon reached 24 months for the first time in a year.
+    The 2028 running totals drawn for May to October end 16 to 21 months out,
+    where only the oldest backtest origins reach, and their lower factors all
+    came out above 1.0: the chart drew a band that did not contain its own
+    line, and the daily update failed validation.
+
+    Keeps what was measured - the upside is still there - and only refuses to
+    publish a band that excludes the point, which is the same rule the monthly
+    bands get from widening against h=1.
+
+    Args:
+        bands: Factors from ``build_intervals``, modified in place
+
+    Returns:
+        The same bands, for chaining
+    """
+    for levels in bands.factors.values():
+        for label, (lo, hi) in levels.items():
+            levels[label] = (min(lo, 1.0), max(hi, 1.0))
+    return bands
+
+
 def _widen_monotonically(bands: IntervalBands) -> None:
     """Make each band at least as wide as the band at the previous horizon."""
     running: Dict[str, Tuple[float, float]] = {}

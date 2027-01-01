@@ -391,6 +391,41 @@ class TestCumulativeBand:
         assert chart['lower'][-1]['cumulative_total'] == projection.lower_80
         assert chart['upper'][-1]['cumulative_total'] == projection.upper_80
 
+    def test_in_january_the_published_days_are_not_scaled(self):
+        """
+        2027-01-01: the anchor follows the year's own Jan 1 marker, whose month
+        is measured in January and never otherwise. The 57 CVEs already out were
+        banded as if forecast, and the chart's 2027 year-end disagreed with the
+        headline by 6 below and 42 above - a failed daily update.
+        """
+        from core.intervals import IntervalBands
+        from forecast_constraints import build_cumulative_band, build_year_projections
+
+        band = IntervalBands()
+        band.factors = {1: {'80': (0.89, 1.74)}}
+        band.max_horizon = 1
+
+        now = '2027-01-01T04:56:37Z'
+        timeline = [
+            {'date': '2027-01-01T00:00:00Z', 'cumulative_total': 0},
+            {'date': now, 'cumulative_total': 57},
+        ]
+        timeline += [
+            {'date': f'2027-{m:02d}-01T00:00:00Z', 'cumulative_total': 57 + (m - 1) * 1000} for m in range(2, 13)
+        ]
+        timeline.append({'date': '2027-12-31T23:59:59Z', 'cumulative_total': 57 + 12000})
+
+        measured = {f'2027-{m:02d}': band for m in range(1, 13)}
+        chart = build_cumulative_band(timeline, {}, measured, observed_until=now)
+        forecasts = {f'2027-{m:02d}': 1000 for m in range(1, 13)}
+        projection = build_year_projections(
+            {'2027-01': 57}, forecasts, partial_month='2027-01', annual_bands={'2027': band}
+        )[2027]
+
+        assert chart['lower'][1]['cumulative_total'] == chart['upper'][1]['cumulative_total'] == 57
+        assert chart['lower'][-1]['cumulative_total'] == projection.lower_80
+        assert chart['upper'][-1]['cumulative_total'] == projection.upper_80
+
     def test_an_unmeasured_marker_falls_back_to_a_correct_accumulation(self):
         """
         A year measured early and unmeasured at its close must not end on a

@@ -14,7 +14,7 @@ import pandas as pd
 from cna_trend_data import calculate_cna_momentum
 from core.base_forecaster import BaseForecaster, ForecastResult
 from core.forecast_engine import ForecastEngine, ForecastSettings
-from core.intervals import apply_intervals, build_intervals, pooled_residuals, validate_coverage
+from core.intervals import apply_intervals, bracket_point, build_intervals, pooled_residuals, validate_coverage
 from core.model_utils import create_model_safe
 from core.validation_mixin import ValidationMixin
 from darts import TimeSeries
@@ -613,7 +613,7 @@ class CVEForecaster(BaseForecaster, ValidationMixin):
             pooled = pooled_residuals(
                 {m: {1: r.log_residuals_by_window.get(name, [])} for m, r in results.items()}, winners
             )
-            band = build_intervals(pooled)
+            band = bracket_point(build_intervals(pooled))
             if band.factors:
                 self.annual_bands[name] = band
         if self.annual_bands:
@@ -919,7 +919,10 @@ class CVEForecaster(BaseForecaster, ValidationMixin):
 
         cumulative_timelines = self._generate_cumulative_timelines(forecasts, actuals_base)
         cumulative_band = build_cumulative_band(
-            cumulative_timelines.get(f'{ENSEMBLE_KEY}_cumulative', []), step_intervals, self.annual_bands
+            cumulative_timelines.get(f'{ENSEMBLE_KEY}_cumulative', []),
+            step_intervals,
+            self.annual_bands,
+            observed_until=self.current_datetime.strftime('%Y-%m-%dT%H:%M:%SZ'),
         )
         # Step bands, not published bands: actual_ytd already contains the current
         # month's published portion, so the year band must add only what each
