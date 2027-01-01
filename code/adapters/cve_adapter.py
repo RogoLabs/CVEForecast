@@ -7,7 +7,7 @@ Extends BaseForecaster with CVE-specific data loading, constraints, and output f
 import json
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any, Dict, List, Optional, Tuple
+from typing import Any, Dict, List, Optional, Sequence, Tuple
 
 import numpy as np
 import pandas as pd
@@ -47,6 +47,7 @@ from forecast_constraints import (
     build_cumulative_band,
     build_year_projections,
     combine_model_forecasts,
+    runaway_members,
 )
 from forecast_tracker import ForecastTracker
 from validation.rolling_origin import NAIVE_MODELS, RollingOriginBacktest, mark_naive_baselines, rank_models
@@ -363,8 +364,14 @@ class CVEForecaster(BaseForecaster, ValidationMixin):
             monthly = {pd.to_datetime(d).strftime('%Y-%m'): v for d, v in result.forecast_values.items()}
             warnings = self.forecast_constraints.check_monthly(list(monthly.values()), recent)
 
-            for year, proj in build_year_projections(actuals, monthly).items():
-                warnings += self.forecast_constraints.check_annual(proj, prev_year_totals.get(year - 1))
+            projections = build_year_projections(actuals, monthly)
+            for year, proj in projections.items():
+                # The year before is compared as a whole year too. In January it
+                # is still mostly forecast, and the published part alone (57
+                # CVEs on 2027-01-01) flagged every model's 2028 at thousands of x.
+                previous = projections.get(year - 1)
+                reference = previous.total if previous is not None else prev_year_totals.get(year - 1)
+                warnings += self.forecast_constraints.check_annual(proj, reference)
 
             if warnings:
                 flagged += 1
@@ -580,7 +587,7 @@ class CVEForecaster(BaseForecaster, ValidationMixin):
         self.backtest_results = results
         return results
 
-    def _build_intervals(self, results: Dict[str, Any]) -> None:
+    def _build_intervals(self, results: Dict[str, Any], exclude: Sequence[str] = ()) -> None:
         """
         Build prediction intervals from the backtest residuals of the chosen pool.
 
@@ -589,8 +596,14 @@ class CVEForecaster(BaseForecaster, ValidationMixin):
 
         Args:
             results: Backtest results from run_backtest()
+            exclude: Models to keep out of the pool, for members whose forecast
+                ran away (see ``runaway_members``)
         """
-        ranked = [r for r in rank_models(results) if r.is_valid and r.model_name not in NAIVE_MODELS]
+        ranked = [
+            r
+            for r in rank_models(results)
+            if r.is_valid and r.model_name not in NAIVE_MODELS and r.model_name not in exclude
+        ]
         if not ranked:
             self.logger.warning('No valid backtest results; prediction intervals unavailable')
             return
@@ -1118,6 +1131,23 @@ class CVEForecaster(BaseForecaster, ValidationMixin):
                 metadata={'hyperparameters': hyperparameters, **attempt.metadata},
             )
         results['models_forecast'] = len(forecasts)
+
+        # Keep a member whose path runs away out of the pool, and rebuild the
+        # bands over the members that remain so they describe what is published.
+        runaways = runaway_members(
+            {name: r.forecast_values for name, r in forecasts.items()},
+            self.ensemble_members,
+            list(self.complete_series().values().flatten()[-12:]),
+            self.forecast_constraints,
+        )
+        if runaways:
+            self.logger.warning(
+                f'Leaving {", ".join(runaways)} out of the ensemble: forecast exceeds '
+                f'{self.forecast_constraints.max_monthly_spike}x the recent monthly max'
+            )
+            self._build_intervals(backtest_results, exclude=runaways)
+        results['ensemble_members'] = self.ensemble_members
+        results['runaway_members'] = runaways
 
         ensemble_monthly = combine_model_forecasts(
             {name: r.forecast_values for name, r in forecasts.items()},

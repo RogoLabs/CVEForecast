@@ -381,6 +381,50 @@ def build_year_projections(
     return projections
 
 
+def runaway_members(
+    per_model: Dict[str, Dict[str, float]],
+    members: List[str],
+    recent_history: List[float],
+    constraints: 'ForecastConstraints',
+) -> List[str]:
+    """
+    Ensemble members whose forecast path crosses the monthly sanity ceiling.
+
+    The ceiling is the one ``check_monthly`` already warns on: any month above
+    ``max_monthly_spike`` times the largest of the recent observed months. A
+    member that crosses it is compounding its own trend, and averaging it in
+    drags the published figure with it. On 2027-01-01 TBATS beat the naive
+    baseline by 0.06 MASE, joined LinearRegression in the pool, and then ran
+    to 156,460 CVEs a month by December 2028 against a recent peak of 21,486.
+    The two-member trimmed mean is a plain mean, so 2027 went from 126,032
+    the day before to 331,846 and 2028 came out at 877,589.
+
+    Selection scores the first months of each path, so it cannot see a
+    divergence that only starts past a year out. This is the aggregate
+    series' counterpart to the CNA pipeline's runaway fallback.
+
+    Args:
+        per_model: ``{model_name: {'YYYY-MM': value}}``
+        members: The pool chosen by the backtest
+        recent_history: Trailing observed monthly values
+        constraints: The configured sanity guards
+
+    Returns:
+        Members to leave out, sorted. Empty when the guards are off, when
+        nothing crosses the ceiling, or when every member does: a pool emptied
+        by its own guard would publish nothing, so it is kept as it was and the
+        warnings stay in the log.
+    """
+    if not constraints.enabled or not recent_history:
+        return []
+    ceiling = max(recent_history) * constraints.max_monthly_spike
+    present = [m for m in members if m in per_model]
+    flagged = sorted(m for m in present if any(v > ceiling for v in per_model[m].values()))
+    if len(flagged) == len(present):
+        return []
+    return flagged
+
+
 def combine_model_forecasts(
     per_model: Dict[str, Dict[str, float]],
     members: Optional[List[str]] = None,
