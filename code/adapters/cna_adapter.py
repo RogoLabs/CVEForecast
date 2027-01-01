@@ -1248,6 +1248,11 @@ class CNAForecaster(BaseForecaster):
                     cumulative_timelines.get(f'{forecast_result.model_name}_cumulative', []),
                     intervals.get('monthly') or {},
                     forecast_result.metadata.get('annual_bands') or {},
+                    # The "now" marker is published count. Without this, in
+                    # January it follows the year's own Jan 1 marker and takes
+                    # the whole month's band: mitre's 7 CVEs on 2027-01-01 were
+                    # drawn inside [194, 443] and failed validation.
+                    observed_until=now.strftime('%Y-%m-%dT%H:%M:%SZ'),
                 )
                 if band:
                     record['cumulative_band'] = band
