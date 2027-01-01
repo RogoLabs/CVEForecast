@@ -14,6 +14,7 @@ from forecast_constraints import (
     YearProjection,
     build_year_projections,
     combine_model_forecasts,
+    runaway_members,
 )
 
 
@@ -231,3 +232,40 @@ class TestEnsemble:
 
     def test_empty_pool(self):
         assert combine_model_forecasts({}) == {}
+
+
+class TestRunawayMembers:
+    """2027-01-01: TBATS joined the pool and ran to 156,460 a month by Dec 2028."""
+
+    RECENT = [18000, 21486, 20000]
+
+    @staticmethod
+    def paths():
+        return {
+            'LinearRegression': {'2027-01': 18356, '2028-12': 73614},
+            'TBATS': {'2027-01': 20445, '2028-03': 88184, '2028-12': 156460},
+        }
+
+    def test_a_member_past_the_monthly_ceiling_is_left_out(self, constraints):
+        out = runaway_members(self.paths(), ['LinearRegression', 'TBATS'], self.RECENT, constraints)
+        assert out == ['TBATS']
+
+    def test_the_ensemble_then_follows_the_members_that_remain(self, constraints):
+        paths = self.paths()
+        members = ['LinearRegression', 'TBATS']
+        keep = [m for m in members if m not in runaway_members(paths, members, self.RECENT, constraints)]
+        combined = combine_model_forecasts(paths, members=keep)
+        assert combined['2028-12'] == 73614
+
+    def test_a_pool_that_would_be_emptied_is_kept(self, constraints):
+        paths = {'TBATS': self.paths()['TBATS']}
+        assert runaway_members(paths, ['TBATS'], self.RECENT, constraints) == []
+
+    def test_only_members_are_considered(self, constraints):
+        out = runaway_members(self.paths(), ['LinearRegression'], self.RECENT, constraints)
+        assert out == []
+
+    def test_nothing_is_left_out_when_the_guards_are_off(self):
+        disabled = ForecastConstraints({'enable_sanity_guards': False})
+        out = runaway_members(self.paths(), ['LinearRegression', 'TBATS'], self.RECENT, disabled)
+        assert out == []
